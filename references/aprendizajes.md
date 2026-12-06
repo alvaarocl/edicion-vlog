@@ -1,0 +1,64 @@
+# Aprendizajes · lo que la skill ha aprendido de Álvaro y Ángel
+
+Leer ENTERO antes de editar. Cada entrada es una corrección real convertida en regla.
+Si una regla de aquí choca con otro archivo, manda la más reciente; si dos editores
+piden lo contrario, preguntar y anotar la decisión (o separar por autor/formato).
+
+Formato de cada entrada:
+```
+## AAAA-MM-DD · quién · tema
+- Corrección: lo que dijo o cambió (cita breve o cifra del diff).
+- Regla: qué hacer a partir de ahora, medible.
+- Cambiado en: archivo(s) donde ya se aplica.
+- Evidencia: proyecto / informe de comparar.py.
+```
+
+## 2026-11-03 · Álvaro · los textos no pueden ser básicos
+- Corrección: «poner dos textos básicos lo puede hacer cualquiera», no se parecían a Santi/Villegas/Nil.
+- Regla: solo estilos medidos de `preset.json` (Helvetica Neue Bold/BoldItalic con tracking
+  negativo, SF Rounded en cifras), tamaños grandes (lista 108 px, golpe 230 px a 1080p),
+  entrada en el frame del onset, texto detrás del sujeto cuando cruza a la persona.
+- Cambiado en: `assets/preset.json`, `scripts/graficos.py`, `references/graficos.md`.
+- Evidencia: `proyectos/demo-estilo` (aprobado: «me mola la prueba»).
+
+## 2026-11-03 · Álvaro · el audio no se oía en DaVinci
+- Corrección: el diálogo no sonaba tras importar.
+- Regla: timeline FCP7 escrito por `exportar.py` (clipitems de audio con `sourcetrack` y
+  `link`); comprobar en Resolve que A1 muestra forma de onda antes de entregar.
+- Cambiado en: `scripts/exportar.py › xmeml`, `references/davinci.md`.
+
+## 2026-11-03 · Álvaro · máscaras desplazadas
+- Corrección: el hueco del texto detrás no coincidía con la cabeza.
+- Regla: máscara por instante real del bruto (fps del bruto), filtro guiado en bordes;
+  revisar siempre sobre el borrador con zoom aplicado.
+- Cambiado en: `scripts/graficos.py › mascaras`, `references/graficos.md`.
+
+## 2026-11-03 · técnico · cosas de Resolve que rompen la importación
+- Regla: sin proyecto abierto, Import › Timeline está desactivado (todo sale gris);
+  imágenes con nombre acabado en número = secuencia offline; la versión App Store solo
+  lee carpetas en Media Storage; Resolve no exporta marcadores en FCP7 XML.
+- Cambiado en: `references/davinci.md`, `scripts/rotulos.py`, `scripts/comparar.py`.
+
+## 2026-11-09 · Álvaro · vlog StartCamp (v1 → v2)
+- Corrección: «si pones primero la presentación no tienes el storytelling desde que me levanto»; quiere el orden de grabación, como los canales de referencia, y arrancar con el despertar (habitación a oscuras, se enciende la luz, corte a «buenos días») con la hora gigante.
+- Regla: el esqueleto es la hora de grabación (ya lo decía `montaje.md`); no reordenar por tema salvo el avance (≤ 20 s). Recursos (calle, comida, metro) **intercalados encima de lo hablado** (V2), nunca en ristra. Muchos más cortes: quitar silencios > 0,4 s y muletillas; no cortar la frase de otra persona.
+- Regla: textos que no tapen al sujeto («organizo» al lado, no detrás) y cifras clave grandes (48 h a 430 px). Subtítulos en todo lo hablado, también en conversaciones de fondo.
+- Regla: nada de sonidos de Apple (alarma del iPhone): derechos. Usar la biblioteca (marimba de Mixkit).
+- Técnico: Blackmagic Cam (iPhone) escribe rotación −90 aunque se grabe en horizontal; detectar la orientación real por caras (Vision) y normalizar sin la marca (`-display_rotation 0` o 180).
+- Pendiente de llevar a scripts: cortes automáticos, estabilización (OpenCV), recursos en V2, contador «PITCH EN», estilos de Rubén Holg (flecha, dato, laterales). Hoy viven en `proyectos/startcamp-2026/proyecto/`.
+- Evidencia: `proyectos/startcamp-2026/proyecto/` (timelines v1 y v2 en Resolve).
+
+## Pendiente de confirmar con el editor
+- Los cortes del demo «se podrían ajustar»: medir con `comparar.py` en el primer vídeo real.
+
+## 2026-11-09 · Álvaro · «se ve peor» tras los primeros clips (StartCamp)
+- Evidencia (exiftool, claves `Blackmagic-design*` de 60 clips en ~/Downloads/A001_*):
+  primeros clips 1/60 · ISO 200 · 5600 K / tinte −4 (aprobados); viernes-sábado ISO fijo en
+  34 con obturación automática 1/160–1/4000 (look de móvil); domingo ISO 40, balance auto
+  3620–3820 K y tinte +10/+15.
+- Regla: obturación fija 1/60 (180°) siempre; ISO manual 200 en interior (o auto con
+  obturación fija si se mueve), nunca bloqueado al mínimo; balance manual, tinte 0.
+- Al ingerir: leer `exiftool -Blackmagic-designShutterSpeed -Blackmagic-designCameraIso
+  -Blackmagic-designCameraWhiteBalanceKelvin -Blackmagic-designCameraWhiteBalanceTint` de
+  cada clip y avisar de obturación > 1/125 o balance distinto entre clips del mismo sitio;
+  igualar color en edición y no usar esos planos en movimientos rápidos.

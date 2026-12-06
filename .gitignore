@@ -1,0 +1,18 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Capturas de vídeos de terceros usadas para estudiar el estilo: solo en local
+assets/referencias/
+
+# Carpetas locales vacías (la biblioteca real vive en ~/.local/share/video-tools)
+assets/fonts/
+assets/music/
+assets/sfx/
+
+# Nunca subir material de proyectos
+proyectos/
+*.mov
+*.mp4
+*.wav
+*.mp3

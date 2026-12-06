@@ -1,0 +1,305 @@
+{
+ "fps": 30,
+ "resolucion": [
+  1920,
+  1080
+ ],
+ "titulo": "demo-estilo",
+ "pistas": {
+  "v1": [
+   {
+    "clip": "IMG_B.mp4",
+    "in": 7.7,
+    "out": 10.95,
+    "nota": "gancho: soy Santi",
+    "zoom": "acercamiento"
+   },
+   {
+    "clip": "IMG_B.mp4",
+    "in": 11.2,
+    "out": 12.95,
+    "nota": "terminar la carrera"
+   },
+   {
+    "clip": "IMG_B.mp4",
+    "in": 15.85,
+    "out": 17.6,
+    "nota": "tres exámenes (corte con zoom)",
+    "zoom": "corte"
+   },
+   {
+    "clip": "IMG_B.mp4",
+    "in": 0.5,
+    "out": 3.0,
+    "nota": "recurso",
+    "gain_db": -18
+   },
+   {
+    "clip": "IMG_B.mp4",
+    "in": 22.5,
+    "out": 25.45,
+    "nota": "sueño",
+    "zoom": "golpe"
+   },
+   {
+    "clip": "IMG_A.mp4",
+    "in": 2.2,
+    "out": 3.3,
+    "nota": "pizza"
+   },
+   {
+    "clip": "IMG_A.mp4",
+    "in": 7.6,
+    "out": 8.65,
+    "nota": "máster",
+    "zoom": "corte"
+   },
+   {
+    "clip": "IMG_A.mp4",
+    "in": 13.0,
+    "out": 14.4,
+    "nota": "fiebre"
+   },
+   {
+    "clip": "IMG_A.mp4",
+    "in": 21.8,
+    "out": 26.3,
+    "nota": "hace 10 días",
+    "zoom": "salida"
+   }
+  ],
+  "a2": [
+   {
+    "musica": "~/.local/share/video-tools/biblioteca/musica/chill/16-just-chill.mp3",
+    "at": 0,
+    "gain_db": -17,
+    "fade": 0.6,
+    "hasta": {
+     "fin": 8
+    }
+   }
+  ],
+  "a3": [
+   {
+    "sfx": "~/.local/share/video-tools/biblioteca/sfx/whoosh/1492-cinematic-whoosh-fast-transition.mp3",
+    "at": {
+     "ini": 3
+    },
+    "gain_db": -10
+   },
+   {
+    "sfx": "~/.local/share/video-tools/biblioteca/sfx/pop/2364-hard-pop-click.mp3",
+    "at": [
+     5,
+     2.9
+    ],
+    "gain_db": -14
+   },
+   {
+    "sfx": "~/.local/share/video-tools/biblioteca/sfx/pop/2364-hard-pop-click.mp3",
+    "at": [
+     6,
+     7.94
+    ],
+    "gain_db": -14
+   },
+   {
+    "sfx": "~/.local/share/video-tools/biblioteca/sfx/pop/2364-hard-pop-click.mp3",
+    "at": [
+     7,
+     13.98
+    ],
+    "gain_db": -14
+   },
+   {
+    "sfx": "~/.local/share/video-tools/biblioteca/sfx/impact/1143-cinematic-whoosh-deep-impact.mp3",
+    "at": [
+     8,
+     25.66
+    ],
+    "gain_db": -9
+   },
+   {
+    "sfx": "~/.local/share/video-tools/biblioteca/sfx/whoosh/1489-air-woosh.mp3",
+    "at": [
+     2,
+     16.56
+    ],
+    "gain_db": -16
+   }
+  ]
+ },
+ "graficos": [
+  {
+   "id": "cin-santi",
+   "estilo": "cinetica",
+   "palabras": [
+    [
+     "santi",
+     [
+      0,
+      7.9
+     ],
+     0.5,
+     0.52
+    ]
+   ],
+   "fin": [
+    0,
+    9.76
+   ]
+  },
+  {
+   "id": "cin-ing",
+   "estilo": "cinetica",
+   "px": 300,
+   "palabras": [
+    [
+     "ingeniería",
+     [
+      0,
+      9.76
+     ],
+     0.5,
+     0.52
+    ]
+   ],
+   "fin": {
+    "fin": 0
+   }
+  },
+  {
+   "id": "cifra-examenes",
+   "estilo": "cifra",
+   "texto": "3 exámenes",
+   "t": [
+    2,
+    16.56
+   ],
+   "fin": {
+    "fin": 2
+   }
+  },
+  {
+   "id": "estado-dias",
+   "estilo": "estado",
+   "texto": "7 días restantes",
+   "t": {
+    "ini": 3
+   },
+   "fin": {
+    "fin": 3
+   }
+  },
+  {
+   "id": "sub-sueno",
+   "estilo": "sub",
+   "frases": [
+    [
+     "También quiero perseguir",
+     [
+      4,
+      22.54
+     ]
+    ],
+    [
+     "mi sueño",
+     [
+      4,
+      23.62
+     ],
+     "sueño"
+    ],
+    [
+     "de la creación de contenido",
+     [
+      4,
+      24.4
+     ]
+    ]
+   ],
+   "fin": {
+    "fin": 4
+   }
+  },
+  {
+   "id": "lista-semana",
+   "estilo": "lista",
+   "lineas": [
+    [
+     "pizza",
+     [
+      5,
+      2.9
+     ]
+    ],
+    [
+     "máster",
+     [
+      6,
+      7.94
+     ]
+    ],
+    [
+     "fiebre",
+     [
+      7,
+      13.98
+     ]
+    ]
+   ],
+   "fin": {
+    "fin": 7
+   }
+  },
+  {
+   "id": "nota-martes",
+   "estilo": "nota",
+   "texto": "martes\nde hoy",
+   "t": [
+    8,
+    22.38
+   ],
+   "fin": [
+    8,
+    25.5
+   ]
+  },
+  {
+   "id": "golpe-10",
+   "estilo": "golpe",
+   "texto": "hace 10 días",
+   "t": [
+    8,
+    25.66
+   ],
+   "fin": {
+    "fin": 8
+   }
+  }
+ ],
+ "marcadores": [
+  {
+   "at": 0,
+   "nombre": "GANCHO"
+  },
+  {
+   "at": {
+    "ini": 3
+   },
+   "nombre": "RECURSO"
+  },
+  {
+   "at": {
+    "ini": 5
+   },
+   "nombre": "LISTA"
+  },
+  {
+   "at": {
+    "ini": 8
+   },
+   "nombre": "CIERRE"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "vlog-santi-villegas-nil",
+  "version": "2.0.0",
+  "medido": "2026-11-03 sobre fotogramas 1080p: santi Yn8zqQ0I3fg/cjPcJHk0QEo, villegas ANVsJhVRufk/CMX2mKSJvCk, nil gFMeKTmc4Kg/txhqjk420aA. Ver references/estilo.md",
+  "referencia_px": "valores en px para un lienzo de 1080 de alto; se escalan por H/1080",
+  "fuentes": {
+    "hn": "/System/Library/Fonts/HelveticaNeue.ttc",
+    "hn_indices": {"bold": 1, "bolditalic": 3, "medium": 10, "condblack": 9},
+    "sf_rounded": "/System/Library/Fonts/SFNSRounded.ttf"
+  },
+  "sombra_suave": {"blur": 9, "alpha": 0.38, "dy": 3},
+  "estilos": {
+    "lista":    {"fuente": "hn:bold", "px": 108, "track": -0.03, "interlinea": 1.22, "x": 0.765, "y": 0.08, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: lista de tareas, cada línea al decirla"},
+    "estado":   {"fuente": "hn:bolditalic", "px": 150, "track": -0.045, "x": 0.5, "y": 0.5, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: '7 días restantes' sobre plano general, entra con el corte"},
+    "golpe":    {"fuente": "hn:bold", "px": 230, "track": -0.03, "mayus": true, "x": 0.47, "y": 0.70, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: 'SIN HOTEL', mayúsculas gigantes con el corte"},
+    "nota":     {"fuente": "hn:bolditalic", "px": 62, "track": -0.03, "interlinea": 0.92, "x": 0.89, "y": 0.72, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: '24h para empezar', nota lateral pequeña en 2 líneas"},
+    "cinetica": {"fuente": "hn:bold", "px": 470, "track": -0.065, "x": 0.5, "y": 0.55, "alinear": "centro", "sombra": "ninguna", "entrada": "seca", "detras": true, "origen": "Villegas: palabras gigantes en minúscula, una a una, alrededor o detrás del sujeto"},
+    "doc":      {"fuente": "hn:bold", "px": 50, "track": -0.03, "interlinea": 1.0, "x": 0.11, "y": 0.66, "alinear": "izquierda", "sombra": "ninguna", "entrada": "seca", "origen": "Villegas documental: texto pequeño que se apila palabra a palabra"},
+    "cifra":    {"fuente": "sf_rounded:Bold", "px": 265, "track": -0.02, "x": 0.5, "y": 0.035, "alinear": "centro", "sombra": "suave", "entrada": "nil4", "detras": true, "origen": "Nil: cifra gigante arriba, detrás de la cabeza, entra en 4 frames"},
+    "sub":      {"fuente": "hn:bolditalic", "px": 58, "track": -0.01, "x": 0.5, "y": 0.905, "alinear": "centro", "trazo": 5, "sombra": "dura", "color": "#FFFFFF", "destaque": "#FFE000", "entrada": "seca", "origen": "Nil: subtítulo Bold Italic con borde negro, palabra clave en amarillo"}
+  },
+  "entradas": {
+    "seca": "aparece completo en el frame del onset (Santi/Villegas: 0 frames de animación)",
+    "nil4": "opacidad 0,35→0,6→0,85→1 y escala 1,06→1,04→1,02→1 en 4 frames"
+  },
+  "zoom": {
+    "golpe":        {"desc": "Nil/Villegas: 100→112,5 % en 5 frames con salida suave, después deriva +3 %/s", "rampa": [1.0, 1.035, 1.065, 1.09, 1.11, 1.125], "deriva_s": 0.03},
+    "empuje":       {"desc": "Nil: acercamiento casi lineal 100→120 % en 1 s y se mantiene", "a": 1.2, "dur": 1.0},
+    "acercamiento": {"desc": "suave durante todo el plano (habla a cámara)", "de": 1.0, "a": 1.07},
+    "salida":       {"desc": "Villegas: últimos 4 frames 100→125 % acelerando, para cortar en movimiento", "rampa": [1.0, 1.03, 1.08, 1.16, 1.25]},
+    "corte":        {"desc": "salto de toma con el mismo encuadre: alternar 100 % / 115 % para que no parezca un salto", "escala": 1.15}
+  }
+}
