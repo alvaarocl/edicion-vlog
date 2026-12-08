@@ -404,8 +404,10 @@ class EDL:
             if text is not None:
                 el.text = str(text)
             return el
-        def rate(p):
-            r = sub(p, 'rate'); sub(r, 'timebase', FPS); sub(r, 'ntsc', 'FALSE')
+        def rate(p, fps=FPS):
+            # fps del propio archivo en <file>: con 30 fijo, Resolve no encontraba un bruto de 25 fps (08-12-2026)
+            ntsc = abs(fps - round(fps)) > 0.01
+            r = sub(p, 'rate'); sub(r, 'timebase', round(fps * 1.001) if ntsc else round(fps)); sub(r, 'ntsc', 'TRUE' if ntsc else 'FALSE')
         files, nfile = {}, [0]
         def file_el(p, src):
             # definición completa en cada uso: con referencias solo por id, Resolve 21 asignaba a algunos clips
@@ -415,9 +417,10 @@ class EDL:
                 files[src] = (f'file-{nfile[0]}', probe(src))
             fid, info = files[src]
             f = sub(p, 'file', id=fid)
-            sub(f, 'name', src.name); sub(f, 'pathurl', src.as_uri()); rate(f)
-            sub(f, 'duration', fr(info['dur']) if info['dur'] else self.total)
-            tc = sub(f, 'timecode'); rate(tc); sub(tc, 'string', '00:00:00:00'); sub(tc, 'frame', 0)
+            ffps = info['fps'] if info['video'] and not info['img'] and info.get('fps') else FPS
+            sub(f, 'name', src.name); sub(f, 'pathurl', src.as_uri()); rate(f, ffps)
+            sub(f, 'duration', round(info['dur'] * ffps) if info['dur'] else self.total)
+            tc = sub(f, 'timecode'); rate(tc, ffps); sub(tc, 'string', '00:00:00:00'); sub(tc, 'frame', 0)
             sub(tc, 'displayformat', 'NDF')
             m = sub(f, 'media')
             if info['video']:

@@ -78,3 +78,9 @@ Formato de cada entrada:
 ## 2026-12-08 · técnico · Blackmagic Cam otra vez −90 y obturación mala
 - Clip `A001_12082041_C012`: horizontal con rotación −90; se normaliza con `ffmpeg -display_rotation 0 -i … -c copy` dentro de `brutos/`, sin recodificar. Así además vive en la carpeta de trabajo (sandbox de Resolve).
 - Exif: 1/25 a 25 fps (debería ser 1/50), ISO 2339, 3160 K. Avisar en la escaleta y proponer reducción de ruido.
+
+## 2026-12-08 · Álvaro · DaVinci no encontraba el bruto al importar
+- Corrección: «no ha encontrado el clip del vídeo donde hablo yo». Los gráficos sí entraban.
+- Causa: el clip de Blackmagic Cam lleva timecode de cámara (20:41:38:00 a 25 fps), y `timeline.xml` declaraba todos los archivos a 30 fps con TC 00:00:00:00. Resolve empareja por timecode y no lo encontraba.
+- Regla: al meter un bruto en `brutos/`, quitarle el timecode (`-write_tmcd 0 -map_metadata -1`, sin recodificar). `exportar.py` escribe en cada `<file>` los fps reales del archivo.
+- Cambiado en: `scripts/exportar.py › xmeml.rate/file_el`. Pendiente: que `ingesta.py` avise del timecode y lo quite él.
