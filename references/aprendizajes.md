@@ -100,3 +100,7 @@ Formato de cada entrada:
 - Corrección 5: en el panel se veía seleccionada la fila «La persona dijo que no» justo cuando el texto dice que confirmó. Regla: revisar las grabaciones de pantalla en busca de selecciones o clics que contradigan la frase, y usar solo los tramos limpios (`in` + `velocidad` baja), enfocando la fila que prueba lo que se dice.
 - Corrección 6: una frase quitada por exactitud («es un plugin que se instala…») la quiere en el vídeo. Regla: lo que diga el editor manda; recuperarla y dejar el aviso en la escaleta.
 - Cambiado en: `scripts/resolve_importar.py`, `scripts/exportar.py` (`--sin-resolve`, `logos` en resolver_tiempos), `scripts/graficos.py` (estilo `logos`), `assets/preset.json › firma_logos`, `assets/logos/`, `SKILL.md`.
+
+### 2026-12-08 · Álvaro · comprobar lo que dice el producto en el código de main, no en un doc de diseño
+- Error: quité «es un plugin que se instala como cualquiera» porque `docs/diseno-producto.md` decía «plugin de WooCommerce: después». El plugin existía en main (`plugins/woocommerce`, v0.2.0) y en open2agents.com/descargas.
+- Regla: antes de quitar o marcar como falsa una frase sobre el producto, mirar `git ls-tree origin/main`, la web pública y sus instrucciones (`/instalar.md`). Un doc de diseño puede estar viejo.
