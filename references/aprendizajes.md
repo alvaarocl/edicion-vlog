@@ -127,3 +127,13 @@ Formato de cada entrada:
   `assets/referencias/miniaturas-miguez/`, `SKILL.md`.
 - Evidencia: aclaración directa de Álvaro; investigación de StartCamp recuperada íntegra,
   con inventarios históricos, seis tutoriales y cuatro referencias visuales.
+
+
+## 2026-12-08 · técnico · capas faciales sin regeneración en Open2Agents
+- Hallazgo: una extracción con Core Image puede cambiar los RGB por gestión de color.
+- Regla: usar solo el alfa calculado y recuperar los RGB del original; comprobar igualdad
+  en la región facial antes del escalado, sin confundir identidad con igualdad tras JPG.
+- Evidencia: `proyectos/o2a-lanzamiento/proyecto/miniaturas/codex-v2/produccion.md`;
+  tres recortes con diferencia máxima RGB 0 en la región interior de cara comprobada.
+  Los finales se revisaron a 420 y 168 px. Son propuestas pendientes de Álvaro, sin test.
+- Cambiado en: `references/miniaturas.md`.

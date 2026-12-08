@@ -36,6 +36,9 @@ Reglas:
   posición y escalado proporcional para encajarlo; nada de deformación o retoque facial.
   Si se genera un fondo o un recurso, hacerlo por separado y superponer después el
   recorte original. No pasar el rostro por una regeneración de la imagen completa.
+  El segmentador solo aporta alfa: copiar RGB del archivo fuente y proteger el interior
+  facial con alfa 255. Verificar diferencia RGB cero antes del escalado; conversiones de
+  color implícitas pueden cambiarlo. Escalado y JPG no conservan igualdad píxel a píxel.
 - Mantener la dirección fotográfica profesional analizada y probar **tres hipótesis de gancho** con
   material real del vídeo. Se puede variar composición, texto y fondo sin cambiar la cara.
 - Guardar junto a cada variante el archivo fuente (y timecode si procede), las referencias
