@@ -269,7 +269,7 @@ def render(g, edl, outdir, W, H):
     n0 = int(round(sts[0][0] * FPS))
     n1 = int(round(g['fin'] * FPS))
     detras = est.get('detras', False) and g.get('detras', True)
-    key = hashlib.sha1(json.dumps(['mascara-v3-margen', g, W, H, PRESET['estilos'][g['estilo']], [c.get('zoom') for c in edl.v1] if detras else 0,
+    key = hashlib.sha1(json.dumps(['mascara-v3-margen-709', g, W, H, PRESET['estilos'][g['estilo']], [c.get('zoom') for c in edl.v1] if detras else 0,
                                    [(str(c['src']), c['n_in'], c['n_off']) for c in edl.v1] if detras else 0],
                                   sort_keys=True, default=str).encode()).hexdigest()[:10]
     # margen para alargar en el editor: CAB frames antes (primer estado) y COLA después (último estado)
@@ -288,7 +288,7 @@ def render(g, edl, outdir, W, H):
             return out, n0, n1 - n0, cab
     mats = mascaras(edl, n0, n1, W, H) if detras else None
     ff = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgba', '-s', f'{W}x{H}',
-                           '-r', str(FPS), '-i', '-', '-c:v', 'prores_ks', '-profile:v', '4444', '-pix_fmt',
+                           '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv', '-c:v', 'prores_ks', '-profile:v', '4444', '-pix_fmt',
                            'yuva444p10le', '-vendor', 'apl0', str(out)], stdin=subprocess.PIPE)
     arrs = [(int(round(t * FPS)), np.array(im)) for t, im in sts]
     for n in range(n0 - cab, n1 + COLA):

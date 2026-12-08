@@ -299,7 +299,8 @@ class EDL:
                     cmd += ['-f', 'lavfi', '-t', f'{dur:.4f}', '-i', 'anullsrc=r=48000:cl=stereo']
                 cmd += ['-map', '0:v:0', '-map', '0:a:0' if c['info']['audio'] else '1:a:0',
                         '-vf', f'scale={W}:{H}:force_original_aspect_ratio=decrease,pad={W}:{H}:(ow-iw)/2:(oh-ih)/2,fps={FPS}'
-                               + zoom_vf(c.get('zoom'), W, H) + ',format=yuv420p',
+                               + zoom_vf(c.get('zoom'), W, H) + ',format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv',
+                        '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv',
                         '-af', f'aresample=48000,volume={c["gain"]}dB', '-ac', '2',
                         '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '22', '-c:a', 'aac', '-b:a', '192k',
                         '-frames:v', str(c['n_dur']), str(seg)]
@@ -332,8 +333,12 @@ class EDL:
             amix.append(f'[a{k}]')
             k += 1
         fc.append(f'{"".join(amix)}amix=inputs={len(amix)}:normalize=0:duration=first,loudnorm=I=-14:TP=-1.5:LRA=11[aout]')
-        vout = v if v != '[0:v]' else '0:v'
+        # salida 4:2:0 etiquetada Rec.709: sin esto el overlay de ProRes 4444 dejaba yuv444p10le sin etiquetas
+        # y cada reproductor pintaba otro color (corregido el 08-12-2026)
+        fc.append(f'{v}format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv[vfin]')
+        vout = '[vfin]'
         cmd = ['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', ';'.join(fc), '-map', vout, '-map', '[aout]',
+               '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv',
                '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '21', '-c:a', 'aac', '-b:a', '192k',
                '-t', f'{self.total / FPS:.3f}', '-movflags', '+faststart', str(out)]
         subprocess.run(cmd, check=True)

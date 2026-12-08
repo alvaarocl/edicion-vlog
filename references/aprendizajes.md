@@ -84,3 +84,10 @@ Formato de cada entrada:
 - Causa: el clip de Blackmagic Cam lleva timecode de cámara (20:41:38:00 a 25 fps), y `timeline.xml` declaraba todos los archivos a 30 fps con TC 00:00:00:00. Resolve empareja por timecode y no lo encontraba.
 - Regla: al meter un bruto en `brutos/`, quitarle el timecode (`-write_tmcd 0 -map_metadata -1`, sin recodificar). `exportar.py` escribe en cada `<file>` los fps reales del archivo.
 - Cambiado en: `scripts/exportar.py › xmeml.rate/file_el`. Pendiente: que `ingesta.py` avise del timecode y lo quite él.
+
+## 2026-12-08 · Álvaro · «el color no es el del móvil» y «las pantallas de Grok tienen ruido»
+- Causa 1: el borrador salía en yuv444p10le sin etiquetas de color (por el overlay de ProRes 4444), y los gráficos y las pantallas pasaban de RGB a YUV con la matriz por defecto (601), también sin etiquetas. Cada reproductor pintaba un color distinto.
+- Regla: todo sale en Rec.709 etiquetado: `scale=out_color_matrix=bt709:out_range=tv,setparams=…bt709` en gráficos y pantallas, y `format=yuv420p,setparams=…` en los tramos y en la salida del borrador. Comprobar con ffprobe que `color_primaries=bt709` antes de entregar.
+- Causa 2: el grano de la firma caía también sobre la captura y parecía ruido de cámara. Regla: grano solo en el fondo navy (0,02), nunca sobre la captura.
+- Toma oscura y cálida (3160 K, ISO 2339): corrección suave horneada en la copia de `brutos/` (`colorchannelmixer rr .95 bb 1.03, eq gamma 1.16 contraste 1.07 saturación 1.12`), además de un .cube igual para Resolve. Al bajar a 1080p la reducción de ruido no aportaba nada.
+- Cambiado en: `scripts/exportar.py`, `scripts/graficos.py`, `scripts/pantalla.py`, `assets/preset.json › pantalla.grano`.

@@ -275,7 +275,7 @@
   "sombra_blur": 34,
   "sombra_alpha": 0.6,
   "sombra_dy": 14,
-  "grano": 0.035
+  "grano": 0.02
  },
  "firma": {
   "desc": "Identidad propia (08-12-2026): Archivo (marca del canal y del Portfolio), cobalto #2439FF, eléctrico #8593FF, navy #0E1A3B, grano de película. Los estilos firma_* sustituyen a los de Helvetica en los vídeos de Álvaro; la maquetación, tiempos y entradas siguen siendo las medidas de Santi/Villegas/Nil.",

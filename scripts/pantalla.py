@@ -56,7 +56,7 @@ def render(g, edl, outdir, W, H):
     n0, n1 = int(round(g['t'] * FPS)), int(round(g['fin'] * FPS))
     vel = g.get('velocidad', 1.0)
     foco = g.get('foco') or [[0, 0.5, 0.5, 1.0]]
-    key = hashlib.sha1(json.dumps(['pantalla-v1', g, W, H, P, str(src)], sort_keys=True, default=str).encode()).hexdigest()[:10]
+    key = hashlib.sha1(json.dumps(['pantalla-v2-709', g, W, H, P, str(src)], sort_keys=True, default=str).encode()).hexdigest()[:10]
     out = Path(outdir) / f"pantalla--{g['id']}-{key}.mov"
     if out.exists():
         return out, n0, n1 - n0, 0
@@ -76,6 +76,8 @@ def render(g, edl, outdir, W, H):
     ImageDraw.Draw(sh_img).rounded_rectangle([cx0, cy0 + int(P['sombra_dy'] * s), cx0 + cw, cy0 + ch + int(P['sombra_dy'] * s)], r, fill=255)
     sh_np = np.array(sh_img.filter(ImageFilter.GaussianBlur(P['sombra_blur'] * s)), np.float32)[..., None] / 255 * P['sombra_alpha']
     bg = fondo(W, H, P) * (1 - sh_np)
+    fuera = np.ones((H, W, 1), np.float32)  # el grano va solo en el fondo: sobre la captura parecía ruido de cámara
+    fuera[cy0:cy0 + ch, cx0:cx0 + cw] = 1 - mask_np
     # etiqueta (píldora) encima de la tarjeta
     etiqueta = None
     if g.get('etiqueta'):
@@ -96,7 +98,7 @@ def render(g, edl, outdir, W, H):
                             f'fps={FPS * vel:.4f}', '-frames:v', str(n_src), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                            stdout=subprocess.PIPE)
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
-                            '-r', str(FPS), '-i', '-', '-c:v', 'prores_ks', '-profile:v', '3', '-pix_fmt',
+                            '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv', '-c:v', 'prores_ks', '-profile:v', '3', '-pix_fmt',
                             'yuv422p10le', '-vendor', 'apl0', str(out)], stdin=subprocess.PIPE)
     last = None
     for n in range(n1 - n0):
@@ -115,7 +117,7 @@ def render(g, edl, outdir, W, H):
             a = etiqueta[..., 3:4]
             fr = fr * (1 - a) + etiqueta[..., :3] * 255 * a
         gr = np.repeat(np.repeat(granos[n % len(granos)], 2, 0), 2, 1)[:H, :W]
-        fr = fr + gr[..., None]
+        fr = fr + gr[..., None] * fuera
         enc.stdin.write(np.clip(fr, 0, 255).astype(np.uint8).tobytes())
     enc.stdin.close(); enc.wait()
     dec.stdout.close(); dec.kill()
