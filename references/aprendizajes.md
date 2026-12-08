@@ -169,3 +169,16 @@ Formato de cada entrada:
   sombras/contactos/luz/bordes y reutilizar el estudio. Identidad y fotos de sesión intactas.
 - Cambiado en: SKILL.md (modalidad solo miniaturas), índice profesional, estudio comparado,
   manifiesto y script reutilizable. Galerías locales; imágenes de terceros fuera de git.
+
+### 2026-12-09 · Claude (revisando la prueba de Zara) · `velocidad` de `pantalla` iba al revés
+- Error: `pantalla.py` decodificaba a `fps=FPS*vel`, así que `velocidad: 0.5` aceleraba al doble y `2` iba a cámara lenta. Los valores pequeños del panel de LOMA (0,13–0,3), que tenían que estirar tramos limpios, recorrían en realidad 10–30 s de grabación.
+- Regla: decodificar a `FPS/vel` (arreglado; caché `pantalla-v3-vel`). `velocidad` < 1 = más lento, como dice la cabecera.
+- Comprobación: medir el brillo del gráfico renderizado contra el bruto en un cambio de página conocido (un fundido a blanco) y ver que el segundo coincide.
+
+### 2026-12-09 · Claude · grabaciones de pantalla del Mac (⌘⇧5): pasarlas antes a 30 fps constantes
+- Las grabaciones de ⌘⇧5 son de 120 fps variables. Para que `in`/`velocidad` de `pantalla` caigan donde toca: `ffmpeg -i grab.mov -vf fps=30,format=yuv420p -c:v hevc_videotoolbox -b:v 40M -tag:v hvc1 -an grab-30.mov` (la copia queda unos 0,2 s retrasada: medir en un corte).
+- Antes de montar, revisar la grabación entera: puede haber llamadas, chats o pestañas privadas (en esta salía una llamada de Discord en los primeros 12 s). Nunca usar esos tramos.
+
+### 2026-12-09 · Álvaro · voz en off grabada aparte sobre una grabación de pantalla
+- Patrón que ha funcionado: el editor narra varias veces mirando el clip ya cortado, con el móvil en el mismo sitio de la toma a cámara. Se eligen las mejores frases de todas las tomas (no tiene por qué ser una toma entera), se cortan por energía (RMS) y la imagen se ajusta a la voz con `velocidad`, no al revés.
+- La voz va en V1 como un clip de vídeo negro con el audio (sin timecode) y la `pantalla` encima. Diferencia de volumen con la toma a cámara: medir con loudnorm y compensar con `gain_db` en el plano (aquí −0,7 dB).

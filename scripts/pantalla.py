@@ -56,7 +56,7 @@ def render(g, edl, outdir, W, H):
     n0, n1 = int(round(g['t'] * FPS)), int(round(g['fin'] * FPS))
     vel = g.get('velocidad', 1.0)
     foco = g.get('foco') or [[0, 0.5, 0.5, 1.0]]
-    key = hashlib.sha1(json.dumps(['pantalla-v2-709', g, W, H, P, str(src)], sort_keys=True, default=str).encode()).hexdigest()[:10]
+    key = hashlib.sha1(json.dumps(['pantalla-v3-vel', g, W, H, P, str(src)], sort_keys=True, default=str).encode()).hexdigest()[:10]
     out = Path(outdir) / f"pantalla--{g['id']}-{key}.mov"
     if out.exists():
         return out, n0, n1 - n0, 0
@@ -93,9 +93,9 @@ def render(g, edl, outdir, W, H):
         etiqueta = np.array(lay, np.float32) / 255
     rng = np.random.default_rng(7)
     granos = [rng.normal(0, P['grano'] * 255, (H // 2, W // 2)).astype(np.float32) for _ in range(6)]
-    n_src = (n1 - n0) + 2  # fps=FPS·vel en la decodificación ya acelera
+    n_src = (n1 - n0) + 2  # decodificar a FPS/vel: cada fotograma de salida avanza vel/FPS s de la grabación
     dec = subprocess.Popen(['ffmpeg', '-v', 'error', '-ss', f"{g.get('in', 0):.3f}", '-i', str(src), '-vf',
-                            f'fps={FPS * vel:.4f}', '-frames:v', str(n_src), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
+                            f'fps={FPS / vel:.4f}', '-frames:v', str(n_src), '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-'],
                            stdout=subprocess.PIPE)
     enc = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'rgb24', '-s', f'{W}x{H}',
                             '-r', str(FPS), '-i', '-', '-vf', 'scale=out_color_matrix=bt709:out_range=tv,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv', '-color_primaries', 'bt709', '-color_trc', 'bt709', '-colorspace', 'bt709', '-color_range', 'tv', '-c:v', 'prores_ks', '-profile:v', '3', '-pix_fmt',
