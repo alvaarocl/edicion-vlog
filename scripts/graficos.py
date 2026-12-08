@@ -197,6 +197,30 @@ def estados(g, W, H):
                 piezas.append((pal, x, y, col))
                 x += ancho(pal, f, tr) + (tr * f.size)
             out.append((t, capa_texto(W, H, piezas, est, s)))
+    elif tipo == 'logos':
+        # marcas: su logo, nunca el nombre escrito. logos: [[nombre_o_ruta, t], …] → fila que crece al decirlos
+        alto = int(est['px'] * s)
+        gap = int(alto * est.get('separacion', 0.45))
+        ims = []
+        for item in g['logos']:
+            ruta = Path(item[0]) if str(item[0]).endswith('.png') else SKILL / 'assets' / 'logos' / f'{item[0]}.png'
+            im = Image.open(ruta).convert('RGBA')
+            im = im.crop(im.getbbox())
+            ims.append((im.resize((max(int(im.width * alto / im.height), 1), alto), Image.LANCZOS), item[1]))
+        for k in range(len(ims)):
+            fila = ims[:k + 1]
+            total = sum(i.width for i, _ in fila) + gap * k
+            x = W * est['x'] - (total / 2 if est.get('alinear', 'centro') == 'centro' else (total if est.get('alinear') == 'derecha' else 0))
+            y = int(H * est['y'])
+            capa = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+            for im, _ in fila:
+                capa.alpha_composite(im, (int(x), y)); x += im.width + gap
+            if est.get('sombra', 'ninguna') != 'ninguna':
+                p = PRESET['sombra_suave']
+                a = Image.fromarray((np.array(capa)[:, :, 3] * p['alpha']).astype(np.uint8)).filter(ImageFilter.GaussianBlur(p['blur'] * s))
+                base = Image.new('RGBA', (W, H), (0, 0, 0, 0)); sh = Image.new('RGBA', (W, H), (0, 0, 0, 255)); sh.putalpha(a)
+                base.alpha_composite(sh, (0, int(p['dy'] * s))); base.alpha_composite(capa); capa = base
+            out.append((fila[-1][1], capa))
     else:
         raise ValueError(f'estilo desconocido {tipo}')
     return est, sorted(out, key=lambda e: e[0])

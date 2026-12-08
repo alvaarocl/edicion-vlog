@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """EDL → timeline.fcpxml (DaVinci Resolve gratis: Archivo › Importar › Línea de tiempo) + borrador.mp4.
 
-Uso:  PY exportar.py edl.json [--out DIR] [--sin-borrador] [--solo-validar]
+Uso:  PY exportar.py edl.json [--out DIR] [--sin-borrador] [--solo-validar] [--sin-resolve]
 Rutas relativas de la EDL se resuelven respecto al JSON; `clip` se busca además en
 inventario.json (por nombre) si no es una ruta existente. Ver references/montaje.md §3.
 """
@@ -180,7 +180,7 @@ class EDL:
         for k in ('t', 'fin'):
             if k in g:
                 g[k] = self.T(g[k])
-        for k in ('palabras', 'lineas', 'frases'):
+        for k in ('palabras', 'lineas', 'frases', 'logos'):
             for item in g.get(k, []):
                 item[1] = self.T(item[1])
         if 'fin' not in g:
@@ -523,6 +523,7 @@ def main():
     ap.add_argument('--out')
     ap.add_argument('--sin-borrador', action='store_true')
     ap.add_argument('--solo-validar', action='store_true')
+    ap.add_argument('--sin-resolve', action='store_true', help='no importar en DaVinci al terminar')
     a = ap.parse_args()
     e = EDL(a.edl)
     print(f'{len(e.v1)} planos, {len(e.over)} gráficos, {len(e.audio)} audios, {e.total / FPS / 60:.1f} min')
@@ -550,6 +551,9 @@ def main():
     if not a.sin_borrador:
         e.borrador(out / 'borrador.mp4')
         print('→', out / 'borrador.mp4')
+    if not a.sin_resolve and (out / 'timeline.xml').exists():
+        # siempre se entrega dentro de Resolve (petición de Álvaro, 08-12-2026): ver resolve_importar.py
+        subprocess.run([sys.executable, str(Path(__file__).with_name('resolve_importar.py')), str(out / 'timeline.xml')])
 
 
 if __name__ == '__main__':

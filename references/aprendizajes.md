@@ -91,3 +91,12 @@ Formato de cada entrada:
 - Causa 2: el grano de la firma caía también sobre la captura y parecía ruido de cámara. Regla: grano solo en el fondo navy (0,02), nunca sobre la captura.
 - Toma oscura y cálida (3160 K, ISO 2339): corrección suave horneada en la copia de `brutos/` (`colorchannelmixer rr .95 bb 1.03, eq gamma 1.16 contraste 1.07 saturación 1.12`), además de un .cube igual para Resolve. Al bajar a 1080p la reducción de ruido no aportaba nada.
 - Cambiado en: `scripts/exportar.py`, `scripts/graficos.py`, `scripts/pantalla.py`, `assets/preset.json › pantalla.grano`.
+
+## 2026-12-08 · Álvaro · siempre dentro de DaVinci, marcas con logo, más gráficos y subtítulos
+- Corrección 1: «que use el CLI de DaVinci o lo que sea para importar automáticamente la timeline». Resolve gratis 21.2.1 sigue sin scripting (`scriptapp` → None). Regla: `exportar.py` llama al final a `resolve_importar.py` (AppleScript: abre Resolve, crea proyecto si no hay, File › Import › Timeline, ⌘⇧G con la ruta). Necesita el permiso de Accesibilidad una vez.
+- Corrección 2: «cuando menciona ChatGPT, Claude, Grok, en vez de las palabras, sus logos; siempre con logo». Regla: marca nombrada = `firma_logos` (PNG en `assets/logos/`, de Lobe Icons, MIT) en el onset de cada nombre, con un pop. Los subtítulos no repiten el nombre debajo.
+- Corrección 3: «entre 0:00 y 0:29 salgo leyendo, literal». Regla: en el gancho y el problema, como mucho 3–4 s seguidos de plano a cámara sin gráfico. Rotar cifra → cinética → logos → lista → golpe → subtítulo.
+- Corrección 4: «metemos pocos subtítulos». Regla: en vídeo de lanzamiento, `firma_sub` en todo lo hablado a cámara (pista V4), en frases de 2–5 palabras cortadas por puntuación o delante de un conector (de, que, y, por, en…), con la palabra clave en eléctrico.
+- Corrección 5: en el panel se veía seleccionada la fila «La persona dijo que no» justo cuando el texto dice que confirmó. Regla: revisar las grabaciones de pantalla en busca de selecciones o clics que contradigan la frase, y usar solo los tramos limpios (`in` + `velocidad` baja), enfocando la fila que prueba lo que se dice.
+- Corrección 6: una frase quitada por exactitud («es un plugin que se instala…») la quiere en el vídeo. Regla: lo que diga el editor manda; recuperarla y dejar el aviso en la escaleta.
+- Cambiado en: `scripts/resolve_importar.py`, `scripts/exportar.py` (`--sin-resolve`, `logos` en resolver_tiempos), `scripts/graficos.py` (estilo `logos`), `assets/preset.json › firma_logos`, `assets/logos/`, `SKILL.md`.

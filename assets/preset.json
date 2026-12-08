@@ -214,6 +214,17 @@
    "px": 30,
    "track": -0.01,
    "origen": "píldora cobalto encima de la tarjeta de pantalla (nombre de la app)"
+  },
+  "firma_logos": {
+   "tipo": "logos",
+   "px": 120,
+   "separacion": 0.45,
+   "x": 0.76,
+   "y": 0.09,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Firma Álvaro (08-12-2026): cuando se nombra una marca (ChatGPT, Claude, Grok…) va su logo, no la palabra. Fila arriba a la derecha, cada logo entra en el onset de su nombre con pop"
   }
  },
  "entradas": {

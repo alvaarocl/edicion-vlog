@@ -60,9 +60,12 @@ ffmpeg de Homebrew no trae `drawtext`: todo texto sale de `graficos.py`.
 7. **Revisar** el borrador: hoja de fotogramas en cada entrada de texto (frame
    del onset y el anterior), cortes de acto, texto detrás del sujeto; escuchar
    cortes, SFX y nivel de música. Corregir y reexportar.
-   Importar en Resolve (puedo hacerlo yo con AppleScript + cliclick si el editor
-   lo autoriza; ver davinci.md) y comprobar zoom en el Inspector.
+   **`exportar.py` importa la timeline en Resolve él solo al terminar** (`scripts/resolve_importar.py`:
+   abre Resolve, crea el proyecto si no hay, File › Import › Timeline). Álvaro lo pidió así: entregar
+   siempre dentro de la app. Requiere una vez el permiso de Accesibilidad; si falta, el script lo dice.
+   `--sin-resolve` para no tocarlo. Después comprobar zoom en el Inspector.
 8. Entregar: borrador, FCPXML, escaleta y cómo importarlo ([davinci](references/davinci.md)).
+9. **Miniaturas: 3 variantes** para «Probar y comparar» de YouTube ([miniaturas](references/miniaturas.md)).
 
 Para preparar un rodaje: [captura](references/captura.md).
 Para estudiar un creador nuevo: `scripts/analizar_referencia.py VIDEO OUTDIR`
@@ -84,6 +87,9 @@ Para estudiar un creador nuevo: `scripts/analizar_referencia.py VIDEO OUTDIR`
   toma, `golpe` en énfasis, `salida` antes de cambiar de escena.
 - Vídeo y audio del mismo clip y rango; nunca voz de una toma sobre labios de
   otra. No regenerar ni sintetizar la voz de nadie.
+- **Marcas = logo, nunca la palabra escrita** (ChatGPT, Claude, Grok, Shopify…): estilo `firma_logos`
+  con los PNG de `assets/logos/`; si falta uno, añadirlo (ver su LEEME). En subtítulos, cortar la
+  frase para no escribir el nombre encima del logo.
 - Personas de fuera del equipo (jurado, mentores, público): marcar en la
   escaleta los planos donde se les ve u oye claramente para que el editor
   confirme permiso antes de publicar.
