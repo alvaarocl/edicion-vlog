@@ -8,7 +8,8 @@ description: >-
   DaVinci Resolve (timeline.xml) y un borrador MP4. Aprende de cada corrección.
   Usar con «edita los brutos», «monta el vlog», «filtra los clips», «prepárame la
   timeline para DaVinci», «qué grabo para…», «aprende de lo que he cambiado» o
-  cuando el editor corrige algo de una edición.
+  cuando el editor corrige algo de una edición. También para crear o revisar las tres
+  miniaturas de un vlog manteniendo las referencias y el rostro real del autor.
 ---
 
 # Edición de vlog · estilo Santi + Villegas + Nil
@@ -66,6 +67,8 @@ ffmpeg de Homebrew no trae `drawtext`: todo texto sale de `graficos.py`.
    `--sin-resolve` para no tocarlo. Después comprobar zoom en el Inspector.
 8. Entregar: borrador, FCPXML, escaleta y cómo importarlo ([davinci](references/davinci.md)).
 9. **Miniaturas: 3 variantes** para «Probar y comparar» de YouTube ([miniaturas](references/miniaturas.md)).
+   En Álvaro, preservar el rostro original al 100 %: usar la foto o el fotograma real
+   en la composición, nunca regenerar, sustituir ni retocar sus rasgos con IA.
 
 Para preparar un rodaje: [captura](references/captura.md).
 Para estudiar un creador nuevo: `scripts/analizar_referencia.py VIDEO OUTDIR`

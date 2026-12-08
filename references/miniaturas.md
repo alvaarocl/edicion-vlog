@@ -15,3 +15,23 @@ Reglas:
   citar la frase real en grande.
 - Marcas con su logo (`assets/logos/`). Ninguna cifra o resultado inventado.
 - 1280×720, JPG < 2 MB. Plantilla: `scripts/miniaturas_ejemplo.py`.
+
+
+## Identidad y referencias de Álvaro (confirmado 08-12-2026)
+
+- **El rostro debe ser Álvaro al 100 % y no se puede modificar.** No generar una persona
+  parecida, hacer face swap, embellecer, reconstruir detalles ni cambiar expresión, ojos,
+  boca, nariz, mandíbula, piel, edad o proporciones. «Mantener identidad» en un prompt
+  no garantiza este requisito.
+- Partir de imágenes originales o fotogramas reales de Álvaro y de las referencias
+  visuales usadas en las miniaturas anteriores. Las referencias de estilo no autorizan
+  a copiar ni sustituir un rostro. Si faltan los originales, pedir su ubicación.
+- Componer con el rostro original en una capa protegida: recorte, máscara del contorno,
+  posición y escalado proporcional para encajarlo; nada de deformación o retoque facial.
+  Si se genera un fondo o un recurso, hacerlo por separado y superponer después el
+  recorte original. No pasar el rostro por una regeneración de la imagen completa.
+- Mantener la firma visual analizada arriba y probar **tres hipótesis de gancho** con
+  material real del vídeo. Se puede variar composición, texto y fondo sin cambiar la cara.
+- Guardar junto a cada variante el archivo fuente (y timecode si procede), las referencias
+  usadas y la hipótesis. Comparar el rostro del resultado con el original antes de entregar;
+  descartar cualquier variante que altere rasgos. Revisar además legibilidad a tamaño móvil.

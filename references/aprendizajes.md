@@ -104,3 +104,13 @@ Formato de cada entrada:
 ### 2026-12-08 · Álvaro · comprobar lo que dice el producto en el código de main, no en un doc de diseño
 - Error: quité «es un plugin que se instala como cualquiera» porque `docs/diseno-producto.md` decía «plugin de WooCommerce: después». El plugin existía en main (`plugins/woocommerce`, v0.2.0) y en open2agents.com/descargas.
 - Regla: antes de quitar o marcar como falsa una frase sobre el producto, mirar `git ls-tree origin/main`, la web pública y sus instrucciones (`/instalar.md`). Un doc de diseño puede estar viejo.
+
+
+## 2026-12-08 · Álvaro · rostro intacto y continuidad en miniaturas
+- Corrección: «todo tiene que ser yo al cien por cien», «no se puede modificar» ningún
+  rostro; usar las imágenes y referencias anteriores y seguir el mismo estilo.
+- Regla: tres variantes por vídeo con hipótesis distintas, rostro original protegido en
+  composición, sin generación ni retoque facial; fondos generados por separado cuando
+  se usen. Verificar contra el original y registrar fuente, referencia e hipótesis.
+- Cambiado en: `SKILL.md`, `references/miniaturas.md`.
+- Evidencia: petición directa de Álvaro en Codex; refuerza la regla previa de cara real.
