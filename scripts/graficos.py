@@ -29,7 +29,8 @@ def fuente(spec, px):
         if fam == 'hn':
             _fonts[key] = ImageFont.truetype(F['hn'], int(px), index=F['hn_indices'][face])
         else:
-            f = ImageFont.truetype(F[fam], int(px))
+            ruta = Path(F[fam])
+            f = ImageFont.truetype(str(ruta if ruta.is_absolute() else SKILL / ruta), int(px))
             f.set_variation_by_name(face)
             _fonts[key] = f
     return _fonts[key]
@@ -62,9 +63,19 @@ def dibuja(d, x, y, txt, f, track, fill, stroke=0):
 
 
 def capa_texto(W, H, piezas, est, s):
-    """piezas: [(texto, x_px, y_base_px, color_rgba)] → RGBA con trazo y sombra del estilo."""
+    """piezas: [(texto, x_px, y_base_px, color_rgba)] → RGBA con trazo y sombra del estilo.
+    est['barra'] (estilos firma_*): barra de color bajo la última pieza, como la marca de Álvaro."""
     f = fuente(est['fuente'], est['px'] * s)
     tr = est.get('track', 0)
+    barra = None
+    if est.get('barra') and piezas:
+        b = est['barra']
+        txt, x, y, _ = piezas[-1]
+        w = ancho(txt, f, tr) * b.get('ancho', 1.0)
+        g = max(int(round(f.size * b.get('grosor', 0.08))), 2)
+        y0 = int(y + f.size * b.get('dy', 0.14))
+        barra = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+        ImageDraw.Draw(barra).rectangle([int(x), y0, int(x + w), y0 + g], fill=hexrgba(b.get('color', '#2439FF')))
     img = Image.new('RGBA', (W, H), (0, 0, 0, 0))
     trazo = int(round(est.get('trazo', 0) * s))
     if trazo:  # trazo negro en una pasada previa para que no pise el relleno vecino
@@ -75,6 +86,8 @@ def capa_texto(W, H, piezas, est, s):
     fill = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(fill)
     for txt, x, y, col in piezas:
         dibuja(d, x, y, txt, f, tr, col)
+    if barra is not None:
+        img.alpha_composite(barra)
     img.alpha_composite(fill)
     som = est.get('sombra', 'ninguna')
     if som != 'ninguna':
@@ -106,9 +119,9 @@ def asc(est, s):
 # ---------- estados: lista de (t_inicio, capa) ----------
 def estados(g, W, H):
     est = dict(PRESET['estilos'][g['estilo']]); est.update({k: v for k, v in g.items() if k in est or k in
-                                                              ('x', 'y', 'px', 'track', 'detras', 'color', 'alinear', 'trazo', 'sombra')})
+                                                              ('x', 'y', 'px', 'track', 'detras', 'color', 'alinear', 'trazo', 'sombra', 'barra')})
     s = H / 1080
-    tipo = g['estilo']
+    tipo = est.get('tipo', g['estilo'])  # firma_* reutilizan la maquetación de un estilo base
     blanco = hexrgba(est.get('color', '#FFFFFC'))
     out = []
     if tipo in ('lista', 'nota', 'doc'):
@@ -249,6 +262,9 @@ CAB, COLA = 30, 60  # frames de margen (1 s antes, 2 s después) para poder alar
 
 
 def render(g, edl, outdir, W, H):
+    if g['estilo'] == 'pantalla':  # grabación de pantalla en tarjeta (scripts/pantalla.py)
+        import pantalla
+        return pantalla.render(g, edl, outdir, W, H)
     est, sts = estados(g, W, H)
     n0 = int(round(sts[0][0] * FPS))
     n1 = int(round(g['fin'] * FPS))

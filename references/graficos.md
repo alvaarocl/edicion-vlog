@@ -79,3 +79,31 @@ Ejemplo completo y probado: `proyectos/demo-estilo/proyecto/edl.json`.
 - Ningún texto 1 frame antes/después del corte (comparar `n_at` en timeline.xml).
 - `detras`: revisar pelo, manos y bordes en 3 frames repartidos.
 - Legible en móvil: nada por debajo de 50 px a 1080p salvo subtítulo.
+
+## Firma de Álvaro · estilos propios (08-12-2026)
+
+Corrección de Álvaro tras el vlog de StartCamp: «los motion graphics eran muy genéricos».
+Se mantienen la **maquetación, los tiempos y las entradas** medidos en Santi, Villegas y Nil
+(son los que funcionan), pero el **aspecto** pasa a ser el de su marca (banner del canal y Portfolio):
+
+| Elemento | Valor |
+|---|---|
+| Tipografía | **Archivo** variable (`assets/fonts/archivo/`, OFL): Black en golpes y cifras, ExtraBold en listas, Bold en subtítulos, Black Italic en estados |
+| Acento | **cobalto `#2439FF`** como barra bajo el golpe y la cifra (`barra` en preset) |
+| Palabra clave | **eléctrico `#8593FF`** en `firma_sub` (el cobalto puro no se lee sobre un plano oscuro) |
+| Fondo de pantallas | **navy `#0E1A3B`** + halo cobalto arriba a la izquierda + grano de película |
+
+Estilos: `firma_cifra`, `firma_golpe`, `firma_lista`, `firma_estado`, `firma_sub`,
+`firma_cinetica` (campo `tipo` en preset = estilo base cuya maquetación reutiliza).
+**En los vídeos de Álvaro, usar `firma_*` por defecto**; los de Helvetica quedan para otros
+editores o si él lo pide.
+
+### `pantalla`: grabación de pantalla en tarjeta (scripts/pantalla.py)
+
+Una grabación de pantalla a pantalla completa no se lee en el móvil. `pantalla` la mete en
+una tarjeta redondeada (86 % del ancho, radio 22 px, sombra) sobre el fondo de la firma, con
+una píldora cobalto con el nombre de la app (`etiqueta`) y un **acercamiento suave a lo que
+se está contando** (`foco`: `[[t_rel, cx, cy, zoom]]`, suavizado). Va en V2 encima del plano
+que habla: la voz sigue siendo la del plano. Una pantalla por frase, y `in` en el instante
+de la grabación que corresponde a lo que se dice; `velocidad` > 1 para acortar esperas.
+Zoom 1,6–2,3 para leer un chat o un panel a 1080p; cambiar de foco a la vez que la palabra.

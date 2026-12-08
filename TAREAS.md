@@ -40,6 +40,8 @@ referencia, importado en Resolve sin offline, doctor en verde, entrada en
 `references/aprendizajes.md`, commit y push (SKILL.md › Guardar lo aprendido).
 
 ## Pendientes sin asignar
+- Medir Marc Lou y Erik Cupsa (vídeos de lanzamiento) con `analizar_referencia.py` y pasar las cifras a estilo.md › Vídeo de lanzamiento.
+- Probar los estilos `firma_*` en un vlog largo (StartCamp 2) y ajustar tamaños con lo que corrija Álvaro.
 - Estilos de Hurtaldo (ver estilo.md): ficha de personaje (cifra gigante + líneas «Clave: valor»), cartela «NOMBRE · EP 01», sello de fecha estilo pantalla de bloqueo iOS, modo cinematográfico (bandas 2,39:1 + subtítulo amarillo pequeño), captura real de pantalla sobre el plano (tarjeta con sombra).
 - Estilos de Sergi Mejuto (ver estilo.md): `hora` con actividad en 2 líneas, widget iOS con cifra + producto, píldora de ubicación, palabra rellena de imagen, palabra clave en color dentro de frase, mockup 3D de app.
 - Tarjeta de presentación: foto recortada + flecha dibujada + nombre (Santi, «Juan →»).

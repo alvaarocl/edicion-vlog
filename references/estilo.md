@@ -175,3 +175,19 @@ anotación a mano con flecha («17 años» subrayado en rojo), composición en t
 en el arranque del ep. 1; conflicto real en el segundo 0; captura real de lo que pasa
 (correo, notificación, resultado); sello de fecha iOS; tramo cinematográfico con bandas
 negras para contar el pasado.
+
+## Vídeo de lanzamiento (Marc Lou, Erik Cupsa) · añadido 08-12-2026 · SIN MEDIR
+
+Del calendario de contenido (Knode, «YouTube: referentes, formatos y micro»): **un vídeo por
+cada lanzamiento, el mismo día**, con el titular de la landing como título (Marc Lou, 166 K;
+Erik Cupsa, «built an app in 48 h with AI»). Aún no se han medido con
+`analizar_referencia.py` (ver TAREAS.md): lo de abajo es el formato, no cifras.
+
+Formato que usamos (primer caso: lanzamiento de Open2Agents, 08-12-2026):
+1. **Gancho con un dato propio** (≤ 10 s): la cifra en `firma_cifra` detrás de la cabeza.
+2. **Problema** en 2–3 frases cortas, una idea por plano, con un `firma_golpe` en el remate.
+3. **Demo real**: la voz a cámara sigue y encima van las grabaciones de pantalla con `pantalla`
+   (una por frase, foco en lo que se dice). Nunca una demo inventada ni datos de demo sin rotular.
+4. **Qué ve el cliente** (panel) y **cómo empezar** (instalación grabada de verdad).
+5. **Llamada a la acción** con la URL en `firma_golpe` (sin mayúsculas).
+Duración 1,5–3 min; corte cada 2–5 s; música electrónica continua bajo la voz.

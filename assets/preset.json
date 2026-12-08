@@ -1,33 +1,286 @@
 {
-  "id": "vlog-santi-villegas-nil",
-  "version": "2.0.0",
-  "medido": "2026-11-03 sobre fotogramas 1080p: santi Yn8zqQ0I3fg/cjPcJHk0QEo, villegas ANVsJhVRufk/CMX2mKSJvCk, nil gFMeKTmc4Kg/txhqjk420aA. Ver references/estilo.md",
-  "referencia_px": "valores en px para un lienzo de 1080 de alto; se escalan por H/1080",
-  "fuentes": {
-    "hn": "/System/Library/Fonts/HelveticaNeue.ttc",
-    "hn_indices": {"bold": 1, "bolditalic": 3, "medium": 10, "condblack": 9},
-    "sf_rounded": "/System/Library/Fonts/SFNSRounded.ttf"
+ "id": "vlog-santi-villegas-nil",
+ "version": "2.0.0",
+ "medido": "2026-11-03 sobre fotogramas 1080p: santi Yn8zqQ0I3fg/cjPcJHk0QEo, villegas ANVsJhVRufk/CMX2mKSJvCk, nil gFMeKTmc4Kg/txhqjk420aA. Ver references/estilo.md",
+ "referencia_px": "valores en px para un lienzo de 1080 de alto; se escalan por H/1080",
+ "fuentes": {
+  "hn": "/System/Library/Fonts/HelveticaNeue.ttc",
+  "hn_indices": {
+   "bold": 1,
+   "bolditalic": 3,
+   "medium": 10,
+   "condblack": 9
   },
-  "sombra_suave": {"blur": 9, "alpha": 0.38, "dy": 3},
-  "estilos": {
-    "lista":    {"fuente": "hn:bold", "px": 108, "track": -0.03, "interlinea": 1.22, "x": 0.765, "y": 0.08, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: lista de tareas, cada línea al decirla"},
-    "estado":   {"fuente": "hn:bolditalic", "px": 150, "track": -0.045, "x": 0.5, "y": 0.5, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: '7 días restantes' sobre plano general, entra con el corte"},
-    "golpe":    {"fuente": "hn:bold", "px": 230, "track": -0.03, "mayus": true, "x": 0.47, "y": 0.70, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: 'SIN HOTEL', mayúsculas gigantes con el corte"},
-    "nota":     {"fuente": "hn:bolditalic", "px": 62, "track": -0.03, "interlinea": 0.92, "x": 0.89, "y": 0.72, "alinear": "centro", "sombra": "suave", "entrada": "seca", "origen": "Santi: '24h para empezar', nota lateral pequeña en 2 líneas"},
-    "cinetica": {"fuente": "hn:bold", "px": 470, "track": -0.065, "x": 0.5, "y": 0.55, "alinear": "centro", "sombra": "ninguna", "entrada": "seca", "detras": true, "origen": "Villegas: palabras gigantes en minúscula, una a una, alrededor o detrás del sujeto"},
-    "doc":      {"fuente": "hn:bold", "px": 50, "track": -0.03, "interlinea": 1.0, "x": 0.11, "y": 0.66, "alinear": "izquierda", "sombra": "ninguna", "entrada": "seca", "origen": "Villegas documental: texto pequeño que se apila palabra a palabra"},
-    "cifra":    {"fuente": "sf_rounded:Bold", "px": 265, "track": -0.02, "x": 0.5, "y": 0.035, "alinear": "centro", "sombra": "suave", "entrada": "nil4", "detras": true, "origen": "Nil: cifra gigante arriba, detrás de la cabeza, entra en 4 frames"},
-    "sub":      {"fuente": "hn:bolditalic", "px": 58, "track": -0.01, "x": 0.5, "y": 0.905, "alinear": "centro", "trazo": 5, "sombra": "dura", "color": "#FFFFFF", "destaque": "#FFE000", "entrada": "seca", "origen": "Nil: subtítulo Bold Italic con borde negro, palabra clave en amarillo"}
+  "sf_rounded": "/System/Library/Fonts/SFNSRounded.ttf",
+  "archivo": "assets/fonts/archivo/Archivo.ttf",
+  "archivo_it": "assets/fonts/archivo/Archivo-Italic.ttf"
+ },
+ "sombra_suave": {
+  "blur": 9,
+  "alpha": 0.38,
+  "dy": 3
+ },
+ "estilos": {
+  "lista": {
+   "fuente": "hn:bold",
+   "px": 108,
+   "track": -0.03,
+   "interlinea": 1.22,
+   "x": 0.765,
+   "y": 0.08,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Santi: lista de tareas, cada línea al decirla"
   },
-  "entradas": {
-    "seca": "aparece completo en el frame del onset (Santi/Villegas: 0 frames de animación)",
-    "nil4": "opacidad 0,35→0,6→0,85→1 y escala 1,06→1,04→1,02→1 en 4 frames"
+  "estado": {
+   "fuente": "hn:bolditalic",
+   "px": 150,
+   "track": -0.045,
+   "x": 0.5,
+   "y": 0.5,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Santi: '7 días restantes' sobre plano general, entra con el corte"
   },
-  "zoom": {
-    "golpe":        {"desc": "Nil/Villegas: 100→112,5 % en 5 frames con salida suave, después deriva +3 %/s", "rampa": [1.0, 1.035, 1.065, 1.09, 1.11, 1.125], "deriva_s": 0.03},
-    "empuje":       {"desc": "Nil: acercamiento casi lineal 100→120 % en 1 s y se mantiene", "a": 1.2, "dur": 1.0},
-    "acercamiento": {"desc": "suave durante todo el plano (habla a cámara)", "de": 1.0, "a": 1.07},
-    "salida":       {"desc": "Villegas: últimos 4 frames 100→125 % acelerando, para cortar en movimiento", "rampa": [1.0, 1.03, 1.08, 1.16, 1.25]},
-    "corte":        {"desc": "salto de toma con el mismo encuadre: alternar 100 % / 115 % para que no parezca un salto", "escala": 1.15}
+  "golpe": {
+   "fuente": "hn:bold",
+   "px": 230,
+   "track": -0.03,
+   "mayus": true,
+   "x": 0.47,
+   "y": 0.7,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Santi: 'SIN HOTEL', mayúsculas gigantes con el corte"
+  },
+  "nota": {
+   "fuente": "hn:bolditalic",
+   "px": 62,
+   "track": -0.03,
+   "interlinea": 0.92,
+   "x": 0.89,
+   "y": 0.72,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Santi: '24h para empezar', nota lateral pequeña en 2 líneas"
+  },
+  "cinetica": {
+   "fuente": "hn:bold",
+   "px": 470,
+   "track": -0.065,
+   "x": 0.5,
+   "y": 0.55,
+   "alinear": "centro",
+   "sombra": "ninguna",
+   "entrada": "seca",
+   "detras": true,
+   "origen": "Villegas: palabras gigantes en minúscula, una a una, alrededor o detrás del sujeto"
+  },
+  "doc": {
+   "fuente": "hn:bold",
+   "px": 50,
+   "track": -0.03,
+   "interlinea": 1.0,
+   "x": 0.11,
+   "y": 0.66,
+   "alinear": "izquierda",
+   "sombra": "ninguna",
+   "entrada": "seca",
+   "origen": "Villegas documental: texto pequeño que se apila palabra a palabra"
+  },
+  "cifra": {
+   "fuente": "sf_rounded:Bold",
+   "px": 265,
+   "track": -0.02,
+   "x": 0.5,
+   "y": 0.035,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "nil4",
+   "detras": true,
+   "origen": "Nil: cifra gigante arriba, detrás de la cabeza, entra en 4 frames"
+  },
+  "sub": {
+   "fuente": "hn:bolditalic",
+   "px": 58,
+   "track": -0.01,
+   "x": 0.5,
+   "y": 0.905,
+   "alinear": "centro",
+   "trazo": 5,
+   "sombra": "dura",
+   "color": "#FFFFFF",
+   "destaque": "#FFE000",
+   "entrada": "seca",
+   "origen": "Nil: subtítulo Bold Italic con borde negro, palabra clave en amarillo"
+  },
+  "firma_cifra": {
+   "fuente": "archivo:Black",
+   "px": 300,
+   "track": -0.045,
+   "x": 0.5,
+   "y": 0.035,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "nil4",
+   "detras": true,
+   "origen": "Firma Álvaro (08-12-2026): cifra de Nil (detrás de la cabeza, nil4) en Archivo Black con barra cobalto debajo, la marca del canal",
+   "tipo": "cifra",
+   "barra": {
+    "color": "#2439FF",
+    "grosor": 0.075,
+    "dy": 0.16,
+    "ancho": 1.0
+   }
+  },
+  "firma_golpe": {
+   "fuente": "archivo:Black",
+   "px": 200,
+   "track": -0.04,
+   "mayus": true,
+   "x": 0.47,
+   "y": 0.7,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Firma Álvaro: remate en mayúsculas Archivo Black con barra cobalto, sustituye al golpe Helvetica de Santi",
+   "tipo": "golpe",
+   "barra": {
+    "color": "#2439FF",
+    "grosor": 0.075,
+    "dy": 0.16,
+    "ancho": 1.0
+   }
+  },
+  "firma_lista": {
+   "fuente": "archivo:ExtraBold",
+   "px": 96,
+   "track": -0.035,
+   "interlinea": 1.22,
+   "x": 0.765,
+   "y": 0.08,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Firma Álvaro: lista de Santi en Archivo ExtraBold",
+   "tipo": "lista"
+  },
+  "firma_estado": {
+   "fuente": "archivo_it:Black Italic",
+   "px": 140,
+   "track": -0.04,
+   "x": 0.5,
+   "y": 0.5,
+   "alinear": "centro",
+   "sombra": "suave",
+   "entrada": "seca",
+   "origen": "Firma Álvaro: estado/reloj en Archivo Black Italic",
+   "tipo": "estado"
+  },
+  "firma_sub": {
+   "fuente": "archivo:Bold",
+   "px": 56,
+   "track": -0.015,
+   "x": 0.5,
+   "y": 0.905,
+   "alinear": "centro",
+   "trazo": 5,
+   "sombra": "dura",
+   "color": "#FFFFFF",
+   "destaque": "#8593FF",
+   "entrada": "seca",
+   "origen": "Firma Álvaro: subtítulo de Nil en Archivo Bold, palabra clave en azul eléctrico #8593FF (el cobalto puro no se lee sobre plano oscuro)",
+   "tipo": "sub"
+  },
+  "firma_cinetica": {
+   "fuente": "archivo:Black",
+   "px": 430,
+   "track": -0.06,
+   "x": 0.5,
+   "y": 0.55,
+   "alinear": "centro",
+   "sombra": "ninguna",
+   "entrada": "seca",
+   "detras": true,
+   "origen": "Firma Álvaro: cinética de Villegas en Archivo Black, detrás del sujeto",
+   "tipo": "cinetica"
+  },
+  "firma_etiqueta": {
+   "fuente": "archivo:SemiBold",
+   "px": 30,
+   "track": -0.01,
+   "origen": "píldora cobalto encima de la tarjeta de pantalla (nombre de la app)"
   }
+ },
+ "entradas": {
+  "seca": "aparece completo en el frame del onset (Santi/Villegas: 0 frames de animación)",
+  "nil4": "opacidad 0,35→0,6→0,85→1 y escala 1,06→1,04→1,02→1 en 4 frames"
+ },
+ "zoom": {
+  "golpe": {
+   "desc": "Nil/Villegas: 100→112,5 % en 5 frames con salida suave, después deriva +3 %/s",
+   "rampa": [
+    1.0,
+    1.035,
+    1.065,
+    1.09,
+    1.11,
+    1.125
+   ],
+   "deriva_s": 0.03
+  },
+  "empuje": {
+   "desc": "Nil: acercamiento casi lineal 100→120 % en 1 s y se mantiene",
+   "a": 1.2,
+   "dur": 1.0
+  },
+  "acercamiento": {
+   "desc": "suave durante todo el plano (habla a cámara)",
+   "de": 1.0,
+   "a": 1.07
+  },
+  "salida": {
+   "desc": "Villegas: últimos 4 frames 100→125 % acelerando, para cortar en movimiento",
+   "rampa": [
+    1.0,
+    1.03,
+    1.08,
+    1.16,
+    1.25
+   ]
+  },
+  "corte": {
+   "desc": "salto de toma con el mismo encuadre: alternar 100 % / 115 % para que no parezca un salto",
+   "escala": 1.15
+  }
+ },
+ "pantalla": {
+  "desc": "Firma Álvaro: grabación de pantalla en tarjeta redondeada con sombra sobre navy + halo cobalto + grano (banner del canal); acercamiento suave a lo que se explica",
+  "fondo": "#0E1A3B",
+  "halo": "#2439FF",
+  "halo_xy": [
+   0.18,
+   0.12
+  ],
+  "halo_radio": 0.9,
+  "halo_fuerza": 0.45,
+  "ancho": 0.86,
+  "alto_max": 0.84,
+  "dy": 0.025,
+  "radio": 22,
+  "sombra_blur": 34,
+  "sombra_alpha": 0.6,
+  "sombra_dy": 14,
+  "grano": 0.035
+ },
+ "firma": {
+  "desc": "Identidad propia (08-12-2026): Archivo (marca del canal y del Portfolio), cobalto #2439FF, eléctrico #8593FF, navy #0E1A3B, grano de película. Los estilos firma_* sustituyen a los de Helvetica en los vídeos de Álvaro; la maquetación, tiempos y entradas siguen siendo las medidas de Santi/Villegas/Nil.",
+  "cobalto": "#2439FF",
+  "electrico": "#8593FF",
+  "navy": "#0E1A3B"
+ }
 }

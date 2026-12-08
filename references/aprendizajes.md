@@ -62,3 +62,19 @@ Formato de cada entrada:
   -Blackmagic-designCameraWhiteBalanceKelvin -Blackmagic-designCameraWhiteBalanceTint` de
   cada clip y avisar de obturación > 1/125 o balance distinto entre clips del mismo sitio;
   igualar color en edición y no usar esos planos en movimientos rápidos.
+
+## 2026-12-08 · Álvaro · motion graphics «muy genéricos» → firma propia
+- Corrección: tras el vlog de StartCamp, los gráficos «no me convencían porque eran muy genéricos»; hay que ir a un estilo nuestro.
+- Regla: en los vídeos de Álvaro, estilos `firma_*` por defecto: Archivo (marca del canal), barra cobalto #2439FF bajo golpe y cifra, palabra clave en eléctrico #8593FF, pantallas sobre navy #0E1A3B con halo cobalto y grano. Se conservan la maquetación y los tiempos medidos en Santi, Villegas y Nil.
+- Regla: las grabaciones de pantalla nunca van a pantalla completa. Van con `pantalla` (tarjeta + foco en lo que se dice, una por frase), encima del plano que habla.
+- Cambiado en: `assets/preset.json` (fuentes, `firma_*`, `pantalla`, `firma`), `assets/fonts/archivo/`, `scripts/graficos.py` (`tipo`, `barra`, rutas relativas), `scripts/pantalla.py`, `references/graficos.md`, `references/estilo.md › Vídeo de lanzamiento`.
+- Evidencia: `proyectos/o2a-lanzamiento` (primer vídeo con la firma; pendiente de su visto bueno).
+
+## 2026-12-08 · técnico · cortes con Whisper antes de una pausa
+- Hallazgo: mlx-whisper alarga el `e` de la última palabra antes de una pausa hasta la palabra siguiente («las» duraba 2,4 s). Cortar en `e + aire` deja silencios o mete el principio de la palabra siguiente.
+- Regla: el final de un corte es el primer silencio de 120 ms tras la palabra, medido con la energía del audio (RMS de 10 ms, umbral = 2,2 × percentil 30), con tope en el inicio de la palabra siguiente. El inicio puede retroceder hasta 0,25 s si ya hay voz.
+- Cambiado en: `proyectos/o2a-lanzamiento/proyecto/fuente/construir_edl.py` (funciones `fin_real` e `ini_real`). Pendiente de pasarlo a `scripts/` como utilidad común.
+
+## 2026-12-08 · técnico · Blackmagic Cam otra vez −90 y obturación mala
+- Clip `A001_12082041_C012`: horizontal con rotación −90; se normaliza con `ffmpeg -display_rotation 0 -i … -c copy` dentro de `brutos/`, sin recodificar. Así además vive en la carpeta de trabajo (sandbox de Resolve).
+- Exif: 1/25 a 25 fps (debería ser 1/50), ISO 2339, 3160 K. Avisar en la escaleta y proponer reducción de ruido.
