@@ -114,3 +114,16 @@ Formato de cada entrada:
   se usen. Verificar contra el original y registrar fuente, referencia e hipótesis.
 - Cambiado en: `SKILL.md`, `references/miniaturas.md`.
 - Evidencia: petición directa de Álvaro en Codex; refuerza la regla previa de cara real.
+
+
+## 2026-12-08 · Álvaro · referencias profesionales y rechazo de las tres de Open2Agents
+- Corrección: las tres preparadas para Open2Agents no le gustan; «referencias anteriores»
+  significa los profesionales estudiados, no esas tres. Pide guardar el análisis completo
+  en la skill para mejorar calidad y rapidez.
+- Regla: dirección fotográfica integrada de MigueZ, sin aspecto de cartel. La firma de
+  motion graphics no obliga a poner bandas cobalto en miniaturas. Leer estudio e imágenes
+  archivados antes de diseñar y registrar nuevas correcciones y resultados reales.
+- Cambiado en: `references/miniaturas.md`, `references/miniaturas-profesionales/`,
+  `assets/referencias/miniaturas-miguez/`, `SKILL.md`.
+- Evidencia: aclaración directa de Álvaro; investigación de StartCamp recuperada íntegra,
+  con inventarios históricos, seis tutoriales y cuatro referencias visuales.
