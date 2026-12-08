@@ -6,7 +6,8 @@ __pycache__/
 assets/referencias/
 
 # Carpetas locales vacías (la biblioteca real vive en ~/.local/share/video-tools)
-assets/fonts/
+assets/fonts/*
+!assets/fonts/archivo/
 assets/music/
 assets/sfx/
 
