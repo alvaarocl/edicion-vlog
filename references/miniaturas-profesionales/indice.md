@@ -42,3 +42,17 @@ correcciones de Álvaro y, cuando exista, resultado real del test. Separar prefe
 Álvaro, observación visual e hipótesis no validada. Mantener el índice breve; ampliar el
 estudio correspondiente. No guardar un dato incierto como regla ni reemplazar una
 preferencia explícita con una métrica sin hablarlo.
+
+## Plex, Nil Ojeda y Fufi (09-12-2026)
+
+- [Estudio comparado y nueve casos ampliados](plex-nil-fufi.md): 2.689 imágenes
+  archivadas, 12 paneles revisados y tres originales ampliados por canal.
+- Plex: escena y emoción; Nil: objeto, acción y consecuencia; Fufi: series,
+  comparación y mensaje físico. Elegir por historia; no imponer un collage de estilos.
+- [Cobertura y casos](plex-nil-fufi-cobertura.json). Archivo visual local en
+  `assets/referencias/{yosoyplex,nil-ojeda,fufi}/2026-12-09/`.
+- TheGrefg excluido como nuevo canal por petición explícita. Las menciones históricas
+  del estudio StartCamp no lo convierten en referencia nueva aprobada.
+- En cada petición abrir 2–3 originales pertinentes y anotar IDs y decisiones;
+  reutilizar el estudio antes de investigar otra vez. No afirmar revisión exhaustiva
+  de todos los archivos ni inferir CTR a partir de visitas.

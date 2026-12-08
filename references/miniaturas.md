@@ -9,6 +9,10 @@ Antes de diseñar, leer [referencias profesionales](miniaturas-profesionales/ind
 las cuatro imágenes archivadas. Es la dirección de miniaturas de Álvaro; no usar como
 referencias las tres versiones de Open2Agents rechazadas.
 
+Consultar también el [estudio de Plex, Nil y Fufi](miniaturas-profesionales/plex-nil-fufi.md).
+En cada petición abrir 2–3 originales relevantes y registrar sus IDs y la decisión visual;
+reutilizar este archivo antes de repetir búsquedas masivas.
+
 Reglas:
 - **3 variantes, cada una una hipótesis distinta** (no tres colores de lo mismo): la cifra,
   la escena o demo, la promesa o las marcas. Se aprende qué tipo de gancho funciona.

@@ -156,3 +156,16 @@ Formato de cada entrada:
   `references/miniaturas-profesionales/indice.md`, `adrian-saenz.md`, manifiestos de casos y
   cobertura. Archivo visual local en `assets/referencias/adrian-saenz/2026-12-08/`.
 - Evidencia: petición y captura de Álvaro; catálogo público archivado y revisión visual.
+
+
+## 2026-12-09 · Álvaro · biblioteca de canales y uso de la skill
+- Petición: archivar los canales abiertos, sumar YoSoyPlex y Nil Ojeda, aprender de cada
+  referencia y usar esta skill en cada miniatura. Tercera pestaña: Fufi. Excluye TheGrefg.
+- Evidencia: navegador Brave mediante Computer Use; catálogos públicos y originales
+  descargados. Plex 699, Nil 986, Fufi 1.004: 2.689 válidas, cero errores.
+- Alcance revisado: cuatro paneles por canal y tres originales ampliados por canal.
+  Archivo completo obtenido no equivale a análisis individual de cada miniatura.
+- Regla: seleccionar referencias según historia, abrir originales, documentar IDs,
+  sombras/contactos/luz/bordes y reutilizar el estudio. Identidad y fotos de sesión intactas.
+- Cambiado en: SKILL.md (modalidad solo miniaturas), índice profesional, estudio comparado,
+  manifiesto y script reutilizable. Galerías locales; imágenes de terceros fuera de git.

@@ -9,7 +9,8 @@ description: >-
   Usar con «edita los brutos», «monta el vlog», «filtra los clips», «prepárame la
   timeline para DaVinci», «qué grabo para…», «aprende de lo que he cambiado» o
   cuando el editor corrige algo de una edición. También para crear o revisar las tres
-  miniaturas de un vlog manteniendo las referencias y el rostro real del autor.
+  miniaturas de YouTube del canal personal de Álvaro, aunque no se pida editar vídeo,
+  manteniendo las referencias profesionales y el rostro real del autor.
 ---
 
 # Edición de vlog · estilo Santi + Villegas + Nil
@@ -28,6 +29,19 @@ decir al editor qué ejecutar. `PY` = `~/.local/share/video-tools/.venv/bin/pyth
 Carpeta de trabajo del editor: `~/.local/share/video-tools/config.json › home`
 (proyectos en `home/proyectos/<slug>/{brutos,proyecto}`).
 ffmpeg de Homebrew no trae `drawtext`: todo texto sale de `graficos.py`.
+
+## Cuando solo se piden miniaturas
+
+Usar esta skill en cada petición de miniatura del canal de Álvaro. Leer
+[aprendizajes](references/aprendizajes.md), [miniaturas](references/miniaturas.md) y el
+[índice profesional](references/miniaturas-profesionales/indice.md). Elegir el estudio
+pertinente (Adrián, Plex, Nil o Fufi), abrir 2–3 originales y registrar qué se toma de ellos.
+Reutilizar el archivo local; no repetir toda la investigación por defecto.
+Para esta modalidad no hace falta ingesta, transcripción, doctor ni render de vídeo.
+Entregar tres hipótesis distintas cuando se pidan finales; fotos de sesión originales,
+identidad intacta y entorno adaptado a la foto. Si faltan fotos aprobadas, preparar
+conceptos y sesión, sin sustituirlas silenciosamente por fotogramas o personas generadas.
+Guardar el aprendizaje y las correcciones en las referencias correspondientes.
 
 ## Flujo
 

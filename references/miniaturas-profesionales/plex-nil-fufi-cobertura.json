@@ -1,0 +1,260 @@
+[
+  {
+    "canal": "YoSoyPlex",
+    "slug": "yosoyplex",
+    "fecha": "2026-12-09",
+    "cobertura": {
+      "total": 699,
+      "unicos": 699,
+      "ok": 699,
+      "errores": [],
+      "por_tipo": {
+        "videos": 666,
+        "shorts": 3,
+        "streams": 30
+      },
+      "paneles": 24
+    },
+    "paneles_revisados": [
+      1,
+      2,
+      12,
+      22
+    ],
+    "casos_ampliados": [
+      {
+        "indice": 1,
+        "tipo": "videos",
+        "id": "UF4Y_vSvQoA",
+        "titulo": "My New $30,000 Friend",
+        "url": "https://www.youtube.com/watch?v=UF4Y_vSvQoA",
+        "duracion": 1467,
+        "vistas_publicas": 167000,
+        "estado": "ok",
+        "archivo": "miniaturas/UF4Y_vSvQoA.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/UF4Y_vSvQoA/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 245644,
+        "sha256": "3607eac6841e22a1e5fff8caaadf81f6ff077dbb3638006e3ab3ce6d3e277035",
+        "luminancia_media": 0.5415,
+        "fraccion_oscura": 0.0818,
+        "fraccion_clara": 0.2349,
+        "saturacion_media": 0.2299
+      },
+      {
+        "indice": 2,
+        "tipo": "videos",
+        "id": "TB0r09mleOQ",
+        "titulo": "Sorprendiendo A Trabajadores Nocturnos Con El Mejor Chef Del Mundo",
+        "url": "https://www.youtube.com/watch?v=TB0r09mleOQ",
+        "duracion": 1813,
+        "vistas_publicas": 2300000,
+        "estado": "ok",
+        "archivo": "miniaturas/TB0r09mleOQ.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/TB0r09mleOQ/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 318589,
+        "sha256": "c454b96a3d8c351895c50bd66a2df4943659e02bb01cbfb52275398da09de92d",
+        "luminancia_media": 0.3842,
+        "fraccion_oscura": 0.2644,
+        "fraccion_clara": 0.0854,
+        "saturacion_media": 0.3442
+      },
+      {
+        "indice": 31,
+        "tipo": "videos",
+        "id": "BdEQrJz2Z44",
+        "titulo": "Volví A Mi Casa Pero Ya Nada Es Igual | La Vuelta Al Mundo 3",
+        "url": "https://www.youtube.com/watch?v=BdEQrJz2Z44",
+        "duracion": 3222,
+        "vistas_publicas": 3800000,
+        "estado": "ok",
+        "archivo": "miniaturas/BdEQrJz2Z44.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/BdEQrJz2Z44/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 163270,
+        "sha256": "06b4656cbc7d9eb6556f786c92620fa3c051ce9cedf2ae3f699558104f8045ca",
+        "luminancia_media": 0.5984,
+        "fraccion_oscura": 0.1145,
+        "fraccion_clara": 0.375,
+        "saturacion_media": 0.3145
+      }
+    ],
+    "limite": "Archivo completo del catálogo público obtenido; revisión visual de 4 paneles y 3 originales por canal. No revisión exhaustiva de cada imagen ni acceso a CTR/PSD/versiones A-B."
+  },
+  {
+    "canal": "Nil Ojeda",
+    "slug": "nil-ojeda",
+    "fecha": "2026-12-09",
+    "cobertura": {
+      "total": 986,
+      "unicos": 986,
+      "ok": 986,
+      "errores": [],
+      "por_tipo": {
+        "videos": 593,
+        "shorts": 393,
+        "streams": 0
+      },
+      "paneles": 33
+    },
+    "paneles_revisados": [
+      1,
+      2,
+      10,
+      20
+    ],
+    "casos_ampliados": [
+      {
+        "indice": 1,
+        "tipo": "videos",
+        "id": "Pkmw2Ur_TEo",
+        "titulo": "Arruinando el Buffet Más Caro de Las Vegas | 21 Días Para Ser Famosos en Estados Unidos",
+        "url": "https://www.youtube.com/watch?v=Pkmw2Ur_TEo",
+        "duracion": 1556,
+        "vistas_publicas": 221000,
+        "estado": "ok",
+        "archivo": "miniaturas/Pkmw2Ur_TEo.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/Pkmw2Ur_TEo/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 365227,
+        "sha256": "2bff447943f4288fc62823b036799c2c7633564e6a6647ee6e8074974e2330ae",
+        "luminancia_media": 0.5773,
+        "fraccion_oscura": 0.0342,
+        "fraccion_clara": 0.159,
+        "saturacion_media": 0.317
+      },
+      {
+        "indice": 4,
+        "tipo": "videos",
+        "id": "cnKUcble0EM",
+        "titulo": "Working Undercover Until I Get Fired | 21 Days to Become Famous in the USA",
+        "url": "https://www.youtube.com/watch?v=cnKUcble0EM",
+        "duracion": 1942,
+        "vistas_publicas": 1000000,
+        "estado": "ok",
+        "archivo": "miniaturas/cnKUcble0EM.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/cnKUcble0EM/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 351146,
+        "sha256": "45204b16bde324c8260e9072b28fd98b323c15cfccb59a56553a217da1cdb9f0",
+        "luminancia_media": 0.4194,
+        "fraccion_oscura": 0.0765,
+        "fraccion_clara": 0.0391,
+        "saturacion_media": 0.3844
+      },
+      {
+        "indice": 7,
+        "tipo": "videos",
+        "id": "Nh1bmu71aJU",
+        "titulo": "I Ruined My Life Opening a Restaurant",
+        "url": "https://www.youtube.com/watch?v=Nh1bmu71aJU",
+        "duracion": 1612,
+        "vistas_publicas": 1500000,
+        "estado": "ok",
+        "archivo": "miniaturas/Nh1bmu71aJU.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/Nh1bmu71aJU/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 303314,
+        "sha256": "8cef25215d389f09c2973b79832d127e004636e6444db2cdf12b2a40009cb7e8",
+        "luminancia_media": 0.466,
+        "fraccion_oscura": 0.0758,
+        "fraccion_clara": 0.1419,
+        "saturacion_media": 0.4602
+      }
+    ],
+    "limite": "Archivo completo del catálogo público obtenido; revisión visual de 4 paneles y 3 originales por canal. No revisión exhaustiva de cada imagen ni acceso a CTR/PSD/versiones A-B."
+  },
+  {
+    "canal": "Fufi",
+    "slug": "fufi",
+    "fecha": "2026-12-09",
+    "cobertura": {
+      "total": 1004,
+      "unicos": 1004,
+      "ok": 1004,
+      "errores": [],
+      "por_tipo": {
+        "videos": 438,
+        "shorts": 566,
+        "streams": 0
+      },
+      "paneles": 34
+    },
+    "paneles_revisados": [
+      1,
+      2,
+      8,
+      15
+    ],
+    "casos_ampliados": [
+      {
+        "indice": 1,
+        "tipo": "videos",
+        "id": "qiEq8ZRVWH8",
+        "titulo": "I Got Addicted to Nicotine for 7 Days",
+        "url": "https://www.youtube.com/watch?v=qiEq8ZRVWH8",
+        "duracion": 2276,
+        "vistas_publicas": 51000,
+        "estado": "ok",
+        "archivo": "miniaturas/qiEq8ZRVWH8.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/qiEq8ZRVWH8/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 240233,
+        "sha256": "49a8a755b3fc65901c7d0ad439832291a858495bbced484ce1d67087eedf7558",
+        "luminancia_media": 0.2399,
+        "fraccion_oscura": 0.5865,
+        "fraccion_clara": 0.0647,
+        "saturacion_media": 0.3033
+      },
+      {
+        "indice": 3,
+        "tipo": "videos",
+        "id": "Cu8ZRbpBomE",
+        "titulo": "I Trained in the World's Strangest Gym",
+        "url": "https://www.youtube.com/watch?v=Cu8ZRbpBomE",
+        "duracion": 1723,
+        "vistas_publicas": 39000,
+        "estado": "ok",
+        "archivo": "miniaturas/Cu8ZRbpBomE.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/Cu8ZRbpBomE/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 360301,
+        "sha256": "132f68808e4e412d873b913bae7cf31fc58b3c1aa5390dd74e511a08defb4688",
+        "luminancia_media": 0.3776,
+        "fraccion_oscura": 0.1503,
+        "fraccion_clara": 0.007,
+        "saturacion_media": 0.3726
+      },
+      {
+        "indice": 17,
+        "tipo": "videos",
+        "id": "XXMZFIyA5RI",
+        "titulo": "5 Tips That Changed My Life in My 20s (And No One Told Me)",
+        "url": "https://www.youtube.com/watch?v=XXMZFIyA5RI",
+        "duracion": 985,
+        "vistas_publicas": 18000,
+        "estado": "ok",
+        "archivo": "miniaturas/XXMZFIyA5RI.jpg",
+        "fuente_imagen": "https://i.ytimg.com/vi/XXMZFIyA5RI/maxresdefault.jpg",
+        "ancho": 1280,
+        "alto": 720,
+        "bytes": 91847,
+        "sha256": "a463d4202efd5f6cc6049fb9484052ecef3c7c404f2a43b02a6ae9c825e78f71",
+        "luminancia_media": 0.4989,
+        "fraccion_oscura": 0.1022,
+        "fraccion_clara": 0.1422,
+        "saturacion_media": 0.3287
+      }
+    ],
+    "limite": "Archivo completo del catálogo público obtenido; revisión visual de 4 paneles y 3 originales por canal. No revisión exhaustiva de cada imagen ni acceso a CTR/PSD/versiones A-B."
+  }
+]
