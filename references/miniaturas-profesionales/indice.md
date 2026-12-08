@@ -15,11 +15,20 @@ salvo nueva referencia, dato que necesite actualizarse o petición de Álvaro.
   (reto de tienda, pizarra + personas + objetivo), 03 TheGrefg (actividad y contexto),
   76 Frikboys (grupo + lugar). Los nombres y títulos proceden del estudio archivado.
 
+## Nueva referencia: Adrián Sáenz (08-12-2026)
+
+- [Estudio completo](adrian-saenz.md): archivo de 975 vídeos y 109 Shorts, 37 paneles
+  recorridos y 13 casos ampliados; jerarquía, luz, sombras, recortes y aplicación.
+- [Sesión de fotos](../miniaturas-sesion-fotos.md): sustituir los fotogramas por originales
+  hechos para miniaturas. Las fotos de Open2Agents `codex-v2` no están aprobadas.
+- Archivo local completo en `assets/referencias/adrian-saenz/2026-12-08/`, excluido de git;
+  leer cobertura antes de afirmar qué se ha estudiado. No repetir extracción por defecto.
+
 ## Dirección que sí quiere Álvaro
 Escena fotográfica integrada, protagonista grande y reconocible, un elemento narrativo
 dominante, profundidad y luz coherentes. Texto corto que complemente el título; puede
 estar sobre un objeto físico. Fondo secundario con información de la actividad. Evitar
-bandas, columnas de texto y aspecto de cartel: las ocho opciones `fieles/` se rechazaron
+bandas automáticas de marca, columnas de texto y aspecto de cartel genérico: las ocho opciones `fieles/` se rechazaron
 por ese estilo. Las tres primeras de Open2Agents también fueron rechazadas el 08-12-2026.
 La firma de motion graphics del vídeo no se traslada automáticamente a la miniatura.
 

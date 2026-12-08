@@ -1,0 +1,61 @@
+{
+  "total": 1084,
+  "unicos": 1084,
+  "ok": 1084,
+  "errores": [],
+  "por_tipo": {
+    "videos": 975,
+    "shorts": 109
+  },
+  "paneles": 37,
+  "resoluciones": {
+    "405x608": 1,
+    "1280x720": 1078,
+    "480x270": 5
+  },
+  "medicion": "Brillo proxy sobre RGB sRGB reducido a 160x90; pesos 0.2126/0.7152/0.0722, sin linealizar. No exposición fotométrica ni atribución de capas.",
+  "videos_metricas": {
+    "luminancia_media": {
+      "p25": 0.3419,
+      "mediana": 0.4375,
+      "p75": 0.5648
+    },
+    "fraccion_oscura": {
+      "p25": 0.1258,
+      "mediana": 0.2235,
+      "p75": 0.3658
+    },
+    "fraccion_clara": {
+      "p25": 0.1028,
+      "mediana": 0.1715,
+      "p75": 0.2866
+    },
+    "saturacion_media": {
+      "p25": 0.2405,
+      "mediana": 0.3213,
+      "p75": 0.4142
+    }
+  },
+  "shorts_metricas": {
+    "luminancia_media": {
+      "p25": 0.1298,
+      "mediana": 0.1694,
+      "p75": 0.2523
+    },
+    "fraccion_oscura": {
+      "p25": 0.4069,
+      "mediana": 0.6176,
+      "p75": 0.7443
+    },
+    "fraccion_clara": {
+      "p25": 0.0013,
+      "mediana": 0.0072,
+      "p75": 0.0415
+    },
+    "saturacion_media": {
+      "p25": 0.2272,
+      "mediana": 0.3109,
+      "p75": 0.4215
+    }
+  }
+}

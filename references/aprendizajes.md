@@ -137,3 +137,22 @@ Formato de cada entrada:
   tres recortes con diferencia máxima RGB 0 en la región interior de cara comprobada.
   Los finales se revisaron a 420 y 168 px. Son propuestas pendientes de Álvaro, sin test.
 - Cambiado en: `references/miniaturas.md`.
+
+
+## 2026-12-08 · Álvaro · fotos de sesión y estudio de Adrián Sáenz
+- Corrección: «las fotos mías que has puesto no me convencen», hará varias fotos y quiere
+  gestos concretos; no quiere que salgan del vídeo. Pide estudiar a Adrián Sáenz con el
+  navegador y archivar todas las miniaturas, incluyendo detalle de sombras y acabado.
+- Regla: fotos específicas por defecto; primero revisar neutral frontal y ambos giros,
+  luego gestos naturales, presentación y escenas con portátil/tarjetas. Persona intacta.
+- Archivo: 975 vídeos + 109 Shorts, 1.084 descargas únicas válidas, cero errores; 37 paneles
+  recorridos y 13 casos ampliados. Computer Use para canal y contraste visual; extracción
+  masiva con yt-dlp y HTTP. No equivale a disponer de PSD, CTR ni todas las versiones A/B.
+- Regla: reutilizar estudio archivado. Distinguir observación, medición y receta propuesta;
+  sombras de contacto, profundidad y recorte son funciones distintas. No atribuir al autor
+  parámetros de Photoshop que no conocemos. Bandas de énfasis pueden existir sin convertir
+  todo en el cartel genérico rechazado.
+- Cambiado en: `SKILL.md`, `references/miniaturas.md`, `references/miniaturas-sesion-fotos.md`,
+  `references/miniaturas-profesionales/indice.md`, `adrian-saenz.md`, manifiestos de casos y
+  cobertura. Archivo visual local en `assets/referencias/adrian-saenz/2026-12-08/`.
+- Evidencia: petición y captura de Álvaro; catálogo público archivado y revisión visual.

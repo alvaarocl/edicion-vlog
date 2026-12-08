@@ -12,13 +12,20 @@ referencias las tres versiones de Open2Agents rechazadas.
 Reglas:
 - **3 variantes, cada una una hipótesis distinta** (no tres colores de lo mismo): la cifra,
   la escena o demo, la promesa o las marcas. Se aprende qué tipo de gancho funciona.
-- **Cara real** sacada de un fotograma del bruto, nunca generada por IA: la miniatura de
-  StartCamp (hecha con imagegen en Codex) cambiaba la cara («diferencias generativas de identidad»).
+- **Persona y cara originales, nunca generadas por IA.** Actualización de Álvaro: fotos
+  de una [sesión específica](miniaturas-sesion-fotos.md) por defecto, no fotogramas del vídeo;
+  las fotos de `codex-v2` no le convencen. El uso anterior de fotogramas queda como recurso
+  que requiere hablarlo, no como sustitución silenciosa si faltan fotos. StartCamp ya
+  había mostrado diferencias de identidad al regenerar la cara.
 - Dirección de Álvaro: escena fotográfica integrada, persona grande, un recurso narrativo
-  dominante y luz coherente según el estudio profesional. 2–4 palabras grandes si hacen
+  dominante y luz coherente según el estudio profesional. Añadir también el
+  [estudio de Adrián Sáenz](miniaturas-profesionales/adrian-saenz.md): retratos de sesión,
+  jerarquía, tarjetas, sombras de contacto y marcas. 2–4 palabras grandes si hacen
   falta; capturas legibles y reales. **Corrección 08-12-2026:** se retira para miniaturas la
   pauta de barra cobalto y degradado navy; corresponde a gráficos del vídeo, y las tres
-  miniaturas que la aplicaban no le gustan. No usar estilo de cartel.
+  miniaturas que la aplicaban no le gustan. Evitar aspecto de cartel genérico. El nuevo
+  estudio de Adrián sí contiene bandas de énfasis: no prohibirlas universalmente ni
+  convertirlas en plantilla obligatoria; decidir según concepto y referencia concreta.
 - Marcas con su logo (`assets/logos/`). Ninguna cifra o resultado inventado.
 - 1280×720, JPG < 2 MB. Plantilla: `scripts/miniaturas_ejemplo.py`.
 

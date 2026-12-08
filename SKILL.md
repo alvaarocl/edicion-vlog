@@ -67,7 +67,9 @@ ffmpeg de Homebrew no trae `drawtext`: todo texto sale de `graficos.py`.
    `--sin-resolve` para no tocarlo. Después comprobar zoom en el Inspector.
 8. Entregar: borrador, FCPXML, escaleta y cómo importarlo ([davinci](references/davinci.md)).
 9. Antes de diseñar miniaturas, leer el [estudio profesional archivado](references/miniaturas-profesionales/indice.md)
-   y revisar sus cuatro referencias visuales; no repetir la investigación por defecto.
+   y revisar las referencias del enfoque elegido (MigueZ y/o Adrián Sáenz); no repetir la
+   investigación por defecto. Para Álvaro, [fotos de sesión](references/miniaturas-sesion-fotos.md)
+   por defecto: las caras de fotogramas usadas en Open2Agents no le convencen.
    **Miniaturas: 3 variantes** para «Probar y comparar» de YouTube ([miniaturas](references/miniaturas.md)).
    En Álvaro, preservar el rostro original al 100 %: usar la foto o el fotograma real
    en la composición, nunca regenerar, sustituir ni retocar sus rasgos con IA.
